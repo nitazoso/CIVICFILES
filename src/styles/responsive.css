@@ -1,0 +1,22 @@
+body.reduced-motion * { animation: none !important; transition: none !important; }
+
+@media (max-width: 1080px) {
+  .crossword-layout { grid-template-columns: 1fr; }
+  .clue-panel { position: static; }
+  .verdict-layout { grid-template-columns: 1fr; }
+  .material-panel { position: static; }
+}
+
+@media (max-width: 760px) {
+  :root { --cell: 28px; }
+  .topbar { flex-wrap: wrap; gap: 10px; padding: 10px 14px; }
+  .topnav { order: 3; width: 100%; overflow-x: auto; }
+  .topbar-user { margin-left: auto; min-width: 0; font-size: 0.7rem; }
+  .page { padding: 20px 14px 44px; }
+  .hero, .two-col, .feature-grid, .legend-grid { grid-template-columns: 1fr; }
+  .file-stack { min-height: 170px; }
+  .puzzle-toolbar { flex-direction: column; }
+  .toolbar-actions { justify-content: flex-start; }
+  .page-head { align-items: flex-start; }
+  .submit-bar .page-actions { width: 100%; }
+}

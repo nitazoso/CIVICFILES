@@ -1,0 +1,240 @@
+{
+  "id": "case-001",
+  "code": "CASE 001",
+  "title": "THE SILENCED VOICE",
+  "titleId": "Suara yang Dibungkam",
+  "difficulty": "Dasar",
+  "topic": "Kebebasan berpendapat, HAM, dan demokrasi di lingkungan sekolah",
+  "summary": "Seorang siswa diminta mencabut tulisannya di majalah dinding. Apakah itu penegakan disiplin, atau pembatasan hak berpendapat?",
+  "brief": [
+    "SMA Negeri 7 memasang majalah dinding sebagai ruang aspirasi siswa. Raka, seorang siswa kelas XI, menulis artikel singkat yang mengusulkan musyawarah tentang aturan seragam dan mengkritik cara guru menanggapi keluhan siswa.",
+    "Keesokan harinya artikel itu hilang. Raka dipanggil ke ruang bimbingan dan konseling, diminta 'menarik kembali' tulisannya, dan dikatakan bahwa kritiknya dianggap mengganggu ketertiban.",
+    "Sebagai penyelidik civic, kamu harus memisahkan fakta, opini, dugaan, dan informasi yang tidak relevan. Dari bukti-bukti itulah kode rahasia dan vonis akhir disusun."
+  ],
+  "chronology": [
+    { "time": "07.10", "event": "Raka menyerahkan naskah 'Catatan Dinding' untuk dipasang di majalah dinding." },
+    { "time": "07.45", "event": "Guru BK memanggil Raka dan memintanya mencabut tulisan karena dianggap mengganggu ketertiban." },
+    { "time": "08.15", "event": "Unggahan foto artikel di akun media sosial kelas dihapus oleh admin sekolah tanpa pemberitahuan." },
+    { "time": "09.00", "event": "Raka menulis catatan pribadi: 'Aku hanya ingin bertanya, bukan memberontak.'" },
+    { "time": "10.30", "event": "Wakil kepala sekolah menyatakan pembicaraan itu hanya nasihat dan tidak ada sanksi tertulis." },
+    { "time": "11.15", "event": "Majalah dinding ditemukan dalam keadaan kosong dengan stempel 'Perlu ditinjau'." }
+  ],
+  "crossword": {
+    "rows": 13,
+    "cols": 14,
+    "secretCode": "ADIL",
+    "secretCodeInstruction": "Empat kotak bertanda khusus berisi huruf kode. Susun hurufnya berdasarkan nomor kecil di sudut kotak untuk membuka dokumen yang disita.",
+    "entries": [
+      { "number": 1, "answer": "MASYARAKAT", "direction": "down", "row": 0, "col": 4, "clue": "Kelompok orang yang hidup bersama dalam wilayah dan memiliki aturan serta budaya bersama.", "hint": "Akar katanya 'masyarakat'." },
+      { "number": 2, "answer": "ASAS", "direction": "across", "row": 2, "col": 1, "clue": "Dasar atau prinsip yang dipakai sebagai pegangan dalam bertindak.", "hint": "Empat huruf, dimulai dari huruf vokal." },
+      { "number": 3, "answer": "BUKTI", "direction": "down", "row": 3, "col": 8, "clue": "Barang, keterangan, atau dokumen yang memperkuat suatu fakta.", "hint": "Kata ini juga dipakai di pengadilan." },
+      { "number": 4, "answer": "FAKTA", "direction": "down", "row": 3, "col": 10, "clue": "Informasi yang kebenarannya dapat dibuktikan.", "hint": "Lawan katanya adalah opini." },
+      { "number": 5, "answer": "NORMA", "direction": "across", "row": 4, "col": 0, "clue": "Aturan atau ketentuan yang berlaku dalam kehidupan bermasyarakat.", "hint": "Lima huruf, berakhir dengan huruf vokal." },
+      { "number": 6, "answer": "OPINI", "direction": "down", "row": 4, "col": 1, "clue": "Pendapat pribadi yang belum tentu benar.", "hint": "Berasal dari kata 'opine'." },
+      { "number": 7, "answer": "ADIL", "direction": "across", "row": 4, "col": 10, "clue": "Sesuai dengan hak dan kewajiban yang seimbang.", "hint": "Kata ini juga menjadi kode rahasia kasus ini." },
+      { "number": 8, "answer": "SAKSI", "direction": "down", "row": 6, "col": 6, "clue": "Orang yang memberi keterangan tentang suatu peristiwa.", "hint": "Dia memberi kesaksian." },
+      { "number": 9, "answer": "KEADILAN", "direction": "across", "row": 7, "col": 4, "clue": "Keadaan ketika hak setiap orang diperlakukan secara sama dan pantas.", "hint": "Kata dasarnya 'adil' dengan awalan ke- dan akhiran -an." },
+      { "number": 10, "answer": "NEGARA", "direction": "down", "row": 7, "col": 11, "clue": "Organisasi politik berdaulat yang memiliki wilayah dan rakyat.", "hint": "Enam huruf, diakhiri vokal." },
+      { "number": 11, "answer": "SISWA", "direction": "across", "row": 8, "col": 0, "clue": "Orang yang sedang menempuh pendidikan di sekolah.", "hint": "Sinonimnya adalah peserta didik." },
+      { "number": 12, "answer": "SIAP", "direction": "across", "row": 10, "col": 5, "clue": "Sudah bersedia untuk melakukan sesuatu.", "hint": "Empat huruf, diawali dan diakhiri konsonan." },
+      { "number": 13, "answer": "GURU", "direction": "across", "row": 11, "col": 9, "clue": "Orang yang profesinya mendidik dan mengajar.", "hint": "Sinonimnya adalah pendidik." }
+    ],
+    "specialCells": [
+      { "order": 1, "row": 8, "col": 4 },
+      { "order": 2, "row": 7, "col": 7 },
+      { "order": 3, "row": 6, "col": 1 },
+      { "order": 4, "row": 7, "col": 9 }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "EV-01",
+      "label": "Bukti A-01",
+      "type": "Dokumen",
+      "title": "Naskah 'Catatan Dinding'",
+      "body": "Naskah tulisan tangan Raka. Isinya mempertanyakan aturan seragam dan mengusulkan musyawarah antara siswa dan guru. Tidak ada kata-kata kasar atau ancaman.",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Isi naskah dapat diperiksa langsung: berisi usulan dan kritik, bukan ajakan melanggar aturan."
+    },
+    {
+      "id": "EV-02",
+      "label": "Bukti A-02",
+      "type": "Dokumen",
+      "title": "Stempel 'Perlu ditinjau'",
+      "body": "Stempel pada majalah dinding bertanggal 11.15. Stempel hanya bertuliskan 'Perlu ditinjau', tanpa alasan tertulis dan tanpa tanda tangan.",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Keberadaan stempel dan ketiadaan alasan tertulis dapat diverifikasi."
+    },
+    {
+      "id": "EV-03",
+      "label": "Bukti B-01",
+      "type": "Pesan",
+      "title": "Pesan singkat dari Guru BK",
+      "body": "\"Tolong tarik tulisanmu. Kalau tidak, nanti sulit kalau ada yang menganggap kamu memberontak.\" Pesan dikirim pukul 07.52.",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Pesan ini benar-benar dikirim; kata 'memberontak' adalah penilaian pengirim, bukan fakta tentang Raka."
+    },
+    {
+      "id": "EV-04",
+      "label": "Bukti B-02",
+      "type": "Pesan",
+      "title": "Obrolan di grup kelas",
+      "body": "Seorang siswa menulis: \"Seragamnya memang terlalu panas, sekolah seharusnya langsung mengubah aturannya.\"",
+      "classification": "opinion",
+      "isRedHerring": false,
+      "note": "Kalimat 'seharusnya' menunjukkan penilaian pribadi, bukan keadaan yang sudah terjadi."
+    },
+    {
+      "id": "EV-05",
+      "label": "Bukti C-01",
+      "type": "Catatan",
+      "title": "Catatan pribadi Raka",
+      "body": "\"Aku hanya ingin bertanya, bukan memberontak. Aku tidak menyuruh siapa pun untuk menolak aturan.\"",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Ini catatan tertulis dari Raka sendiri; isi pernyataannya dapat diperiksa, meski maksud hatinya tetap perlu interpretasi."
+    },
+    {
+      "id": "EV-06",
+      "label": "Bukti D-01",
+      "type": "Pernyataan",
+      "title": "Kesaksian Wakil Kepala Sekolah",
+      "body": "\"Itu hanya nasihat. Tidak ada sanksi tertulis, dan siswa yang bersangkutan tidak dilaporkan.\"",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Fakta bahwa pernyataan itu disampaikan dan tidak ada sanksi tertulis dapat dicek; tetap saja, nasihat bisa menekan kebebasan berpendapat."
+    },
+    {
+      "id": "EV-07",
+      "label": "Bukti D-02",
+      "type": "Pernyataan",
+      "title": "Kesaksian seorang siswa",
+      "body": "\"Saya jadi takut ikut bicara di kelas setelah melihat tulisan Raka dicopot.\"",
+      "classification": "opinion",
+      "isRedHerring": false,
+      "note": "Perasaan takut itu nyata bagi yang merasakan, tetapi merupakan tanggapan subjektif, bukan data objektif."
+    },
+    {
+      "id": "EV-08",
+      "label": "Bukti A-03",
+      "type": "Dokumen",
+      "title": "Tata tertib sekolah, Pasal 12",
+      "body": "Kegiatan karya tulis siswa wajib mendapat informasi dari guru pembina. Tata tertib tidak memuat larangan kritik terhadap kebijakan sekolah.",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Teks peraturan dapat dibaca langsung dan menjadi dasar apakah tindakan sekolah memiliki dasar aturan."
+    },
+    {
+      "id": "EV-09",
+      "label": "Bukti X-01",
+      "type": "Dokumen",
+      "title": "Struk kantin",
+      "body": "Struk pembelian air mineral dan roti sebesar Rp12.000, bertanggal 07.05.",
+      "classification": "irrelevant",
+      "isRedHerring": true,
+      "note": "Struk ini tidak menjelaskan mengapa tulisan dicopot."
+    },
+    {
+      "id": "EV-10",
+      "label": "Bukti X-02",
+      "type": "Pesan",
+      "title": "Pesan tentang lapangan banjir",
+      "body": "\"Lapangan basket banjir, pertandingan besok dipindah ke aula ya.\"",
+      "classification": "irrelevant",
+      "isRedHerring": true,
+      "note": "Informasi jadwal olahraga tidak berkaitan dengan perkara ini."
+    },
+    {
+      "id": "EV-11",
+      "label": "Bukti D-03",
+      "type": "Pernyataan",
+      "title": "Dugaan dari seorang teman",
+      "body": "\"Pasti ada guru yang tidak suka pada Raka, makanya dia sengaja disuruh diam.\"",
+      "classification": "speculation",
+      "isRedHerring": false,
+      "note": "Kata 'pasti' tanpa bukti pendukung menandakan dugaan, bukan fakta."
+    },
+    {
+      "id": "EV-12",
+      "label": "Bukti A-04",
+      "type": "Dokumen",
+      "title": "Nota hasil pembicaraan (terkunci)",
+      "body": "Nota lisan yang dicatat ulang: Raka diminta 'mempertimbangkan kembali' tulisannya. Di bawahnya ada coretan: kode pembuka berkaitan dengan sikap yang seimbang.",
+      "classification": "fact",
+      "isRedHerring": false,
+      "lockedByCode": true,
+      "note": "Dokumen ini terbuka setelah kode rahasia dari kotak khusus TTS dimasukkan."
+    }
+  ],
+  "verdict": {
+    "instruction": "Pilih satu jawaban paling tepat untuk setiap pertanyaan. Kamu baru bisa melihat pembahasan setelah semua jawaban dikirim.",
+    "questions": [
+      {
+        "id": "VQ-1",
+        "question": "Apa yang sebenarnya terjadi?",
+        "options": [
+          "Raka diminta mencabut tulisannya karena kritiknya dianggap mengganggu ketertiban, tanpa alasan tertulis yang jelas.",
+          "Raka melanggar tata tertib karena menulis artikel tanpa izin guru pembina.",
+          "Sekolah memberikan sanksi tertulis berupa pemindahan kelas.",
+          "Tidak terjadi apa pun; artikel memang sudah selesai dipasang."
+        ],
+        "correct": 0,
+        "explanation": "Naskah dan kesaksian menunjukkan permintaan pencabutan karena kritik, bukan karena pelanggaran tata tertib yang diatur tertulis."
+      },
+      {
+        "id": "VQ-2",
+        "question": "Prinsip PPKn apa yang berkaitan?",
+        "options": [
+          "Kebebasan berpendapat, hak dan kewajiban warga negara, serta demokrasi yang mengutamakan musyawarah.",
+          "Kedaulatan rakyat hanya diwujudkan melalui pemilihan umum.",
+          "Persatuan sehingga perbedaan pendapat harus ditiadakan.",
+          "Checks and balances antarlembaga negara."
+        ],
+        "correct": 0,
+        "explanation": "Kasus ini menyentuh hak berpendapat, kewajiban menghormati hak orang lain, dan cara demokratis menyikapi kritik."
+      },
+      {
+        "id": "VQ-3",
+        "question": "Apa dasar hukum atau konstitusionalnya?",
+        "options": [
+          "UUD 1945 Pasal 28E ayat (3) dan Pasal 28F",
+          "UUD 1945 Pasal 31 ayat (1) saja",
+          "UUD 1945 Pasal 33 ayat (3)",
+          "UUD 1945 Pasal 34 ayat (1)"
+        ],
+        "correct": 0,
+        "explanation": "Pasal 28E ayat (3) menjamin kebebasan menyampaikan pendapat, sedangkan Pasal 28F menjamin kebebasan memperoleh dan menyampaikan informasi."
+      },
+      {
+        "id": "VQ-4",
+        "question": "Bagaimana penyelesaian yang tepat?",
+        "options": [
+          "Menggelar musyawarah, menjelaskan alasan aturan secara terbuka, dan mencantumkan dasar tertulis jika membatasi pendapat.",
+          "Melarang semua kritik tanpa penjelasan.",
+          "Menghapus tulisan tanpa catatan dan tanpa pemberitahuan.",
+          "Memindahkan siswa yang mengkritik ke kelas lain."
+        ],
+        "correct": 0,
+        "explanation": "Demokrasi mengutamakan musyawarah, keterbukaan, dan perlakuan adil. Pembatasan pendapat memerlukan dasar yang jelas dan proporsional."
+      }
+    ],
+    "material": {
+      "title": "Catatan materi: hak berpendapat dalam demokrasi",
+      "paragraphs": [
+        "Hak Asasi Manusia (HAM) adalah hak yang melekat pada setiap orang sejak lahir, bukan pemberian sekolah atau pemerintah. Kebebasan menyampaikan pendapat termasuk salah satu HAM yang dijamin dalam UUD 1945, antara lain Pasal 28E ayat (3) tentang kebebasan berserikat, berkumpul, dan mengeluarkan pendapat, serta Pasal 28F tentang kebebasan memperoleh, mencari, mengolah, dan menyampaikan informasi.",
+        "Demokrasi tidak hanya berarti pemilihan umum. Di sekolah, demokrasi terlihat ketika siswa diberi ruang menyampaikan aspirasi, guru mendengarkan, dan perbedaan pendapat diselesaikan dengan musyawarah. Mengkritik aturan bukan berarti membangkang; kritik adalah bagian dari partisipasi warga negara yang belajar.",
+        "Pembatasan pendapat memang dimungkinkan demi ketertiban, keamanan, dan hak orang lain, tetapi harus berdasar aturan yang jelas, proporsional, dan tidak diskriminatif. Tata tertib sekolah dalam berkas ini justru tidak melarang kritik, sehingga tindakan mencopot tulisan tanpa alasan tertulis perlu dipertanyakan.",
+        "Setiap hak memiliki kewajiban yang menyertainya. Siswa bebas berpendapat, tetapi wajib menghormati hak teman, menggunakan bahasa yang tidak menghina atau memfitnah, dan menjaga ketertiban belajar. Sebaliknya, sekolah wajib mengelola keberagaman pendapat dengan adil dan transparan."
+      ],
+      "points": [
+        "Fakta: naskah dapat dibaca, stempel ada, dan tidak ada sanksi tertulis.",
+        "Opini: 'seharusnya diubah' dan rasa takut adalah tanggapan pribadi yang sah, tetapi bukan pembuktian.",
+        "Dugaan: 'pasti ada yang tidak suka' tidak bisa dijadikan dasar keputusan tanpa bukti.",
+        "Tidak relevan: struk kantin dan jadwal lapangan banjir hanya pengganggu penyelidikan."
+      ]
+    }
+  }
+}

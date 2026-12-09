@@ -1,0 +1,101 @@
+import './styles/main.css';
+import { loadState } from './engine/GameState.js';
+import { currentRoute, navigate, onRouteChange, startRouter } from './router.js';
+import { delegate, setHeaderActive } from './utils/helpers.js';
+import * as home from './pages/Home.js';
+import * as nameEntry from './pages/NameEntry.js';
+import * as caseSelection from './pages/CaseSelection.js';
+import * as investigation from './pages/Investigation.js';
+import * as crosswordRoom from './pages/Crossword.js';
+import * as evidenceBoard from './pages/EvidenceBoard.js';
+import * as verdict from './pages/FinalVerdict.js';
+import * as result from './pages/Result.js';
+import * as leaderboard from './pages/Leaderboard.js';
+import * as settings from './pages/Settings.js';
+import caseData from './data/cases/case-001.json';
+import { canAnalyzeCase } from './engine/InvestigationEngine.js';
+import { navbarMarkup } from './components/Navbar.js';
+
+const routes = {
+  home,
+  name: nameEntry,
+  cases: caseSelection,
+  investigation,
+  crossword: crosswordRoom,
+  board: evidenceBoard,
+  verdict,
+  result,
+  leaderboard,
+  settings,
+};
+
+const navItems = [
+  { path: 'home', label: 'Beranda' },
+  { path: 'cases', label: 'Kasus' },
+  { path: 'leaderboard', label: 'Peringkat' },
+  { path: 'settings', label: 'Pengaturan' },
+];
+
+let cleanup = null;
+
+function canEnter(path, state) {
+  if (path === 'home' || path === 'name' || path === 'leaderboard' || path === 'settings') return true;
+  if (!state.nickname) return false;
+  const progress = state.progress['case-001'];
+  if (path === 'cases' || path === 'investigation') return true;
+  if (path === 'crossword') return progress.introViewed;
+  if (path === 'board') return canAnalyzeCase(caseData, progress);
+  if (path === 'verdict') return progress.evidence.submitted;
+  if (path === 'result') return progress.verdict.submitted;
+  return false;
+}
+
+function shell(state) {
+  return `
+    <div class="app-shell">
+      ${navbarMarkup(state, navItems)}
+      <main id="page-root"></main>
+      <footer class="footer">Civic Files v1.0 · Data tersimpan lokal · Konten PPKn SMA</footer>
+    </div>`;
+}
+
+function renderApp() {
+  const { path } = currentRoute();
+  if (!routes[path]) {
+    navigate('home');
+    return;
+  }
+  const state = loadState();
+  if (!canEnter(path, state)) {
+    const fallback =
+      path === 'result' || path === 'verdict'
+        ? 'board'
+        : path === 'board' && state.progress[caseData.id].crossword.codeUnlocked
+          ? 'investigation'
+          : 'cases';
+    navigate(fallback);
+    return;
+  }
+  if (cleanup) cleanup();
+  cleanup = null;
+
+  const app = document.getElementById('app');
+  app.innerHTML = shell(state);
+  const pageRoot = document.getElementById('page-root');
+  pageRoot.innerHTML = routes[path].render(state);
+  const maybeCleanup = routes[path].bind?.(pageRoot, state);
+  if (typeof maybeCleanup === 'function') cleanup = maybeCleanup;
+  document.body.classList.toggle('reduced-motion', state.settings.reducedMotion);
+  setHeaderActive(path);
+  window.scrollTo({ top: 0, behavior: 'auto' });
+}
+
+delegate(document, '[data-route]', 'click', (_event, target) => navigate(target.dataset.route));
+onRouteChange(renderApp);
+startRouter();
+
+if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {});
+  });
+}

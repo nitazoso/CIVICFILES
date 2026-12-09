@@ -1,0 +1,35 @@
+.app-shell { min-height: 100vh; display: flex; flex-direction: column; }
+
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 12px 28px;
+  border-bottom: 1px solid var(--border);
+  background: rgba(16, 17, 20, 0.94);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(8px);
+}
+
+main { flex: 1; }
+
+.page { max-width: 1040px; margin: 0 auto; padding: 30px 28px 60px; }
+.page.is-wide { max-width: 1360px; }
+
+.page-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 18px;
+  margin-bottom: 24px;
+}
+.page-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.status-note { color: var(--muted); font-size: 0.8rem; margin-right: auto; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.submit-bar { display: flex; justify-content: space-between; gap: 20px; align-items: center; flex-wrap: wrap; margin-top: 18px; color: var(--muted); font-size: 0.82rem; }
+.submit-bar .page-actions { margin-top: 0; }
+.footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 0.72rem; padding: 16px 28px; text-align: center; }

@@ -1,0 +1,16 @@
+:root {
+  --bg: #101114;
+  --panel: #172334;
+  --panel-2: #1d2b3d;
+  --border: #2b3c50;
+  --text: #D9DCE2;
+  --muted: #98a3b3;
+  --accent: #A52632;
+  --accent-dim: #6f1c25;
+  --steel: #6d8299;
+  --danger: #A52632;
+  --ok: #4f8f6f;
+  --cell: 34px;
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.42);
+  color-scheme: dark;
+}

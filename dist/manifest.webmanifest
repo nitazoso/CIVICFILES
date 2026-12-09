@@ -1,0 +1,19 @@
+{
+  "name": "Civic Files: The Last Evidence",
+  "short_name": "Civic Files",
+  "description": "Game edukasi PPKn SMA: selidiki bukti, pecahkan kode, dan tetapkan vonis.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101114",
+  "theme_color": "#101114",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -17,11 +17,17 @@ export function navigate(path) {
 
 export function onRouteChange(listener) {
   listeners.add(listener);
-  if (!window.location.hash) window.location.hash = '#/home';
   return () => listeners.delete(listener);
 }
 
 export function startRouter() {
+  if (!window.location.hash) {
+    try {
+      window.history.replaceState(null, '', '#/home');
+    } catch {
+      window.location.hash = '#/home';
+    }
+  }
   window.addEventListener('hashchange', () => {
     listeners.forEach((listener) => listener(currentRoute()));
   });

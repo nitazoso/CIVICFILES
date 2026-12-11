@@ -4,46 +4,175 @@
   "title": "THE SILENCED VOICE",
   "titleId": "Suara yang Dibungkam",
   "difficulty": "Dasar",
-  "topic": "Kebebasan berpendapat, HAM, dan demokrasi di lingkungan sekolah",
+  "topic": "Kebebasan berpendapat, HAM, demokrasi, dan Pancasila di lingkungan sekolah",
   "summary": "Seorang siswa diminta mencabut tulisannya di majalah dinding. Apakah itu penegakan disiplin, atau pembatasan hak berpendapat?",
   "brief": [
     "SMA Negeri 7 memasang majalah dinding sebagai ruang aspirasi siswa. Raka, seorang siswa kelas XI, menulis artikel singkat yang mengusulkan musyawarah tentang aturan seragam dan mengkritik cara guru menanggapi keluhan siswa.",
     "Keesokan harinya artikel itu hilang. Raka dipanggil ke ruang bimbingan dan konseling, diminta 'menarik kembali' tulisannya, dan dikatakan bahwa kritiknya dianggap mengganggu ketertiban.",
-    "Sebagai penyelidik civic, kamu harus memisahkan fakta, opini, dugaan, dan informasi yang tidak relevan. Dari bukti-bukti itulah kode rahasia dan vonis akhir disusun."
+    "Sebagai penyelidik civic, kamu harus memisahkan fakta, opini, dugaan, dan informasi yang tidak relevan. Dari bukti-bukti itulah kode rahasia dan vonis akhir disusun dengan dasar Pancasila, demokrasi, norma, dan konstitusi."
   ],
   "chronology": [
-    { "time": "07.10", "event": "Raka menyerahkan naskah 'Catatan Dinding' untuk dipasang di majalah dinding." },
-    { "time": "07.45", "event": "Guru BK memanggil Raka dan memintanya mencabut tulisan karena dianggap mengganggu ketertiban." },
-    { "time": "08.15", "event": "Unggahan foto artikel di akun media sosial kelas dihapus oleh admin sekolah tanpa pemberitahuan." },
-    { "time": "09.00", "event": "Raka menulis catatan pribadi: 'Aku hanya ingin bertanya, bukan memberontak.'" },
-    { "time": "10.30", "event": "Wakil kepala sekolah menyatakan pembicaraan itu hanya nasihat dan tidak ada sanksi tertulis." },
-    { "time": "11.15", "event": "Majalah dinding ditemukan dalam keadaan kosong dengan stempel 'Perlu ditinjau'." }
+    {
+      "time": "07.10",
+      "event": "Raka menyerahkan naskah 'Catatan Dinding' untuk dipasang di majalah dinding."
+    },
+    {
+      "time": "07.45",
+      "event": "Guru BK memanggil Raka dan memintanya mencabut tulisan karena dianggap mengganggu ketertiban."
+    },
+    {
+      "time": "08.15",
+      "event": "Unggahan foto artikel di akun media sosial kelas dihapus oleh admin sekolah tanpa pemberitahuan."
+    },
+    {
+      "time": "09.00",
+      "event": "Raka menulis catatan pribadi: 'Aku hanya ingin bertanya, bukan memberontak.'"
+    },
+    {
+      "time": "10.30",
+      "event": "Wakil kepala sekolah menyatakan pembicaraan itu hanya nasihat dan tidak ada sanksi tertulis."
+    },
+    {
+      "time": "11.15",
+      "event": "Majalah dinding ditemukan dalam keadaan kosong dengan stempel 'Perlu ditinjau'."
+    }
   ],
   "crossword": {
-    "rows": 13,
-    "cols": 14,
+    "rows": 17,
+    "cols": 17,
     "secretCode": "ADIL",
     "secretCodeInstruction": "Empat kotak bertanda khusus berisi huruf kode. Susun hurufnya berdasarkan nomor kecil di sudut kotak untuk membuka dokumen yang disita.",
     "entries": [
-      { "number": 1, "answer": "MASYARAKAT", "direction": "down", "row": 0, "col": 4, "clue": "Kelompok orang yang hidup bersama dalam wilayah dan memiliki aturan serta budaya bersama.", "hint": "Akar katanya 'masyarakat'." },
-      { "number": 2, "answer": "ASAS", "direction": "across", "row": 2, "col": 1, "clue": "Dasar atau prinsip yang dipakai sebagai pegangan dalam bertindak.", "hint": "Empat huruf, dimulai dari huruf vokal." },
-      { "number": 3, "answer": "BUKTI", "direction": "down", "row": 3, "col": 8, "clue": "Barang, keterangan, atau dokumen yang memperkuat suatu fakta.", "hint": "Kata ini juga dipakai di pengadilan." },
-      { "number": 4, "answer": "FAKTA", "direction": "down", "row": 3, "col": 10, "clue": "Informasi yang kebenarannya dapat dibuktikan.", "hint": "Lawan katanya adalah opini." },
-      { "number": 5, "answer": "NORMA", "direction": "across", "row": 4, "col": 0, "clue": "Aturan atau ketentuan yang berlaku dalam kehidupan bermasyarakat.", "hint": "Lima huruf, berakhir dengan huruf vokal." },
-      { "number": 6, "answer": "OPINI", "direction": "down", "row": 4, "col": 1, "clue": "Pendapat pribadi yang belum tentu benar.", "hint": "Berasal dari kata 'opine'." },
-      { "number": 7, "answer": "ADIL", "direction": "across", "row": 4, "col": 10, "clue": "Sesuai dengan hak dan kewajiban yang seimbang.", "hint": "Kata ini juga menjadi kode rahasia kasus ini." },
-      { "number": 8, "answer": "SAKSI", "direction": "down", "row": 6, "col": 6, "clue": "Orang yang memberi keterangan tentang suatu peristiwa.", "hint": "Dia memberi kesaksian." },
-      { "number": 9, "answer": "KEADILAN", "direction": "across", "row": 7, "col": 4, "clue": "Keadaan ketika hak setiap orang diperlakukan secara sama dan pantas.", "hint": "Kata dasarnya 'adil' dengan awalan ke- dan akhiran -an." },
-      { "number": 10, "answer": "NEGARA", "direction": "down", "row": 7, "col": 11, "clue": "Organisasi politik berdaulat yang memiliki wilayah dan rakyat.", "hint": "Enam huruf, diakhiri vokal." },
-      { "number": 11, "answer": "SISWA", "direction": "across", "row": 8, "col": 0, "clue": "Orang yang sedang menempuh pendidikan di sekolah.", "hint": "Sinonimnya adalah peserta didik." },
-      { "number": 12, "answer": "SIAP", "direction": "across", "row": 10, "col": 5, "clue": "Sudah bersedia untuk melakukan sesuatu.", "hint": "Empat huruf, diawali dan diakhiri konsonan." },
-      { "number": 13, "answer": "GURU", "direction": "across", "row": 11, "col": 9, "clue": "Orang yang profesinya mendidik dan mengajar.", "hint": "Sinonimnya adalah pendidik." }
+      {
+        "number": 1,
+        "answer": "KEWAJIBAN",
+        "direction": "across",
+        "row": 1,
+        "col": 2,
+        "clue": "Sesuatu yang harus dilakukan warga negara; pasangan dari hak.",
+        "hint": "Berkaitan dengan tanggung jawab."
+      },
+      {
+        "number": 2,
+        "answer": "IDEOLOGI",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "clue": "Kumpulan nilai dan cita-cita yang menjadi pedoman bangsa.",
+        "hint": "Berasal dari kata idea dan logos."
+      },
+      {
+        "number": 3,
+        "answer": "SILA",
+        "direction": "down",
+        "row": 3,
+        "col": 11,
+        "clue": "Bagian dari lima prinsip dalam Pancasila.",
+        "hint": "Ada lima dalam Pancasila."
+      },
+      {
+        "number": 4,
+        "answer": "NILAI",
+        "direction": "down",
+        "row": 3,
+        "col": 15,
+        "clue": "Sesuatu yang dianggap penting dan menjadi pedoman hidup.",
+        "hint": "Terkandung dalam kelima sila."
+      },
+      {
+        "number": 5,
+        "answer": "MUSYAWARAH",
+        "direction": "down",
+        "row": 4,
+        "col": 2,
+        "clue": "Cara menyelesaikan perbedaan pendapat melalui perundingan.",
+        "hint": "Bagian dari Sila keempat."
+      },
+      {
+        "number": 6,
+        "answer": "KONSTITUSI",
+        "direction": "across",
+        "row": 4,
+        "col": 6,
+        "clue": "Hukum dasar yang menjadi landasan penyelenggaraan negara.",
+        "hint": "UUD 1945 adalah salah satunya."
+      },
+      {
+        "number": 7,
+        "answer": "KEADILAN",
+        "direction": "down",
+        "row": 6,
+        "col": 9,
+        "clue": "Keadaan ketika hak setiap orang diperlakukan secara sama dan pantas.",
+        "hint": "Berkaitan dengan Sila kelima."
+      },
+      {
+        "number": 8,
+        "answer": "DEMOKRASI",
+        "direction": "down",
+        "row": 7,
+        "col": 13,
+        "clue": "Sistem yang menempatkan rakyat sebagai pemegang kedaulatan.",
+        "hint": "Rakyat berpartisipasi dalam pemerintahan."
+      },
+      {
+        "number": 9,
+        "answer": "PANCASILA",
+        "direction": "across",
+        "row": 8,
+        "col": 1,
+        "clue": "Dasar negara dan ideologi bangsa Indonesia.",
+        "hint": "Terdiri atas lima sila."
+      },
+      {
+        "number": 10,
+        "answer": "ADIL",
+        "direction": "down",
+        "row": 8,
+        "col": 5,
+        "clue": "Sesuai dengan hak dan kewajiban yang seimbang.",
+        "hint": "Menjadi kode rahasia kasus ini."
+      },
+      {
+        "number": 11,
+        "answer": "HOAKS",
+        "direction": "across",
+        "row": 13,
+        "col": 2,
+        "clue": "Informasi palsu yang disebarkan seolah-olah benar.",
+        "hint": "Perlu diperiksa kebenarannya."
+      },
+      {
+        "number": 12,
+        "answer": "NORMA",
+        "direction": "across",
+        "row": 13,
+        "col": 9,
+        "clue": "Aturan atau pedoman perilaku dalam kehidupan masyarakat.",
+        "hint": "Membantu menciptakan ketertiban."
+      }
     ],
     "specialCells": [
-      { "order": 1, "row": 8, "col": 4 },
-      { "order": 2, "row": 7, "col": 7 },
-      { "order": 3, "row": 6, "col": 1 },
-      { "order": 4, "row": 7, "col": 9 }
+      {
+        "order": 1,
+        "row": 12,
+        "col": 9
+      },
+      {
+        "order": 2,
+        "row": 7,
+        "col": 13
+      },
+      {
+        "order": 3,
+        "row": 7,
+        "col": 15
+      },
+      {
+        "order": 4,
+        "row": 8,
+        "col": 8
+      }
     ]
   },
   "evidence": [
@@ -141,11 +270,11 @@
       "id": "EV-10",
       "label": "Bukti X-02",
       "type": "Pesan",
-      "title": "Pesan tentang lapangan banjir",
-      "body": "\"Lapangan basket banjir, pertandingan besok dipindah ke aula ya.\"",
-      "classification": "irrelevant",
-      "isRedHerring": true,
-      "note": "Informasi jadwal olahraga tidak berkaitan dengan perkara ini."
+      "title": "Pesan berantai tentang Raka",
+      "body": "\"Katanya Raka akan mengajak demo dan sudah menyiapkan petisi palsu.\" Pesan diteruskan di grup tanpa sumber yang jelas.",
+      "classification": "speculation",
+      "isRedHerring": false,
+      "note": "Klaim tanpa bukti seperti ini adalah contoh hoaks dan post-truth. Emosi dan keyakinan tidak menggantikan fakta."
     },
     {
       "id": "EV-11",
@@ -186,54 +315,58 @@
       },
       {
         "id": "VQ-2",
-        "question": "Prinsip PPKn apa yang berkaitan?",
+        "question": "Prinsip Pancasila dan demokrasi apa yang berkaitan?",
         "options": [
-          "Kebebasan berpendapat, hak dan kewajiban warga negara, serta demokrasi yang mengutamakan musyawarah.",
           "Kedaulatan rakyat hanya diwujudkan melalui pemilihan umum.",
           "Persatuan sehingga perbedaan pendapat harus ditiadakan.",
-          "Checks and balances antarlembaga negara."
+          "Kemanusiaan yang adil dan beradab, musyawarah, kebebasan berpendapat, serta menghormati hak orang lain.",
+          "Nilai Pancasila hanya berlaku dalam kehidupan pribadi."
         ],
-        "correct": 0,
-        "explanation": "Kasus ini menyentuh hak berpendapat, kewajiban menghormati hak orang lain, dan cara demokratis menyikapi kritik."
+        "correct": 2,
+        "explanation": "Kasus ini menyentuh Sila kedua, keempat, dan kelima, serta prinsip demokrasi tentang kebebasan berpendapat, musyawarah, dan penghormatan hak orang lain."
       },
       {
         "id": "VQ-3",
-        "question": "Apa dasar hukum atau konstitusionalnya?",
+        "question": "Apa kedudukan UUD 1945 dalam kasus ini?",
         "options": [
-          "UUD 1945 Pasal 28E ayat (3) dan Pasal 28F",
-          "UUD 1945 Pasal 31 ayat (1) saja",
-          "UUD 1945 Pasal 33 ayat (3)",
-          "UUD 1945 Pasal 34 ayat (1)"
+          "UUD 1945 hanya berlaku di lingkungan sekolah.",
+          "UUD 1945 adalah konstitusi tertulis dan hukum dasar yang menjadi landasan aturan negara.",
+          "UUD 1945 sama dengan tata tertib sekolah.",
+          "UUD 1945 bukan bagian dari konstitusi Indonesia."
         ],
-        "correct": 0,
-        "explanation": "Pasal 28E ayat (3) menjamin kebebasan menyampaikan pendapat, sedangkan Pasal 28F menjamin kebebasan memperoleh dan menyampaikan informasi."
+        "correct": 1,
+        "explanation": "Konstitusi adalah hukum dasar penyelenggaraan negara. UUD 1945 adalah konstitusi tertulis, sedangkan tata tertib sekolah adalah aturan yang berada di bawahnya."
       },
       {
         "id": "VQ-4",
         "question": "Bagaimana penyelesaian yang tepat?",
         "options": [
-          "Menggelar musyawarah, menjelaskan alasan aturan secara terbuka, dan mencantumkan dasar tertulis jika membatasi pendapat.",
           "Melarang semua kritik tanpa penjelasan.",
           "Menghapus tulisan tanpa catatan dan tanpa pemberitahuan.",
-          "Memindahkan siswa yang mengkritik ke kelas lain."
+          "Memindahkan siswa yang mengkritik ke kelas lain.",
+          "Menggelar musyawarah, menjelaskan alasan aturan secara terbuka, dan mencantumkan dasar tertulis jika membatasi pendapat."
         ],
-        "correct": 0,
+        "correct": 3,
         "explanation": "Demokrasi mengutamakan musyawarah, keterbukaan, dan perlakuan adil. Pembatasan pendapat memerlukan dasar yang jelas dan proporsional."
       }
     ],
     "material": {
-      "title": "Catatan materi: hak berpendapat dalam demokrasi",
+      "title": "Catatan materi: Pancasila, demokrasi, dan kebebasan berpendapat",
       "paragraphs": [
-        "Hak Asasi Manusia (HAM) adalah hak yang melekat pada setiap orang sejak lahir, bukan pemberian sekolah atau pemerintah. Kebebasan menyampaikan pendapat termasuk salah satu HAM yang dijamin dalam UUD 1945, antara lain Pasal 28E ayat (3) tentang kebebasan berserikat, berkumpul, dan mengeluarkan pendapat, serta Pasal 28F tentang kebebasan memperoleh, mencari, mengolah, dan menyampaikan informasi.",
-        "Demokrasi tidak hanya berarti pemilihan umum. Di sekolah, demokrasi terlihat ketika siswa diberi ruang menyampaikan aspirasi, guru mendengarkan, dan perbedaan pendapat diselesaikan dengan musyawarah. Mengkritik aturan bukan berarti membangkang; kritik adalah bagian dari partisipasi warga negara yang belajar.",
-        "Pembatasan pendapat memang dimungkinkan demi ketertiban, keamanan, dan hak orang lain, tetapi harus berdasar aturan yang jelas, proporsional, dan tidak diskriminatif. Tata tertib sekolah dalam berkas ini justru tidak melarang kritik, sehingga tindakan mencopot tulisan tanpa alasan tertulis perlu dipertanyakan.",
-        "Setiap hak memiliki kewajiban yang menyertainya. Siswa bebas berpendapat, tetapi wajib menghormati hak teman, menggunakan bahasa yang tidak menghina atau memfitnah, dan menjaga ketertiban belajar. Sebaliknya, sekolah wajib mengelola keberagaman pendapat dengan adil dan transparan."
+        "Pancasila adalah dasar negara dan ideologi bangsa Indonesia. Kelima silanya merupakan satu kesatuan. Dalam kasus ini, Sila kedua (Kemanusiaan yang Adil dan Beradab) mengingatkan bahwa setiap orang berhak diperlakukan dengan adil; Sila keempat (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan) menekankan musyawarah; dan Sila kelima (Keadilan Sosial bagi Seluruh Rakyat Indonesia) menuntut perlakuan yang seimbang antara hak dan kewajiban.",
+        "Pancasila sebagai ideologi terbuka memiliki nilai dasar yang tetap, tetapi penerapannya dapat menyesuaikan perkembangan zaman. Sikap terbuka berarti menerima perbedaan pendapat dan kritik sebagai bagian dari kehidupan bersama, bukan memaksakan satu pemikiran.",
+        "Nilai Pancasila dapat dibedakan menjadi nilai dasar, nilai instrumental, dan nilai praksis. Nilai dasar terdapat dalam kelima sila; nilai instrumental adalah penjabaran dalam aturan seperti tata tertib atau undang-undang; nilai praksis adalah penerapannya dalam kehidupan sehari-hari. Tata tertib sekolah adalah contoh nilai instrumental, sedangkan cara guru dan siswa saling menghormati adalah nilai praksis.",
+        "Demokrasi menempatkan rakyat sebagai pemegang kedaulatan. Prinsip demokrasi meliputi persamaan kedudukan warga negara, kebebasan menyampaikan pendapat, menghormati hak orang lain, musyawarah, pemilihan umum yang demokratis, dan supremasi hukum. Kebebasan berpendapat harus dilakukan secara bertanggung jawab dengan memperhatikan hukum dan hak orang lain.",
+        "Norma adalah aturan atau pedoman perilaku. Kesepakatan bersama diperlukan untuk menciptakan ketertiban dan menyelesaikan perbedaan pendapat. Mengkritik aturan bukan berarti membangkang; kritik dapat menjadi bagian dari partisipasi warga negara.",
+        "Tantangan kehidupan modern antara lain hoaks, yaitu informasi palsu yang disebarkan seolah-olah benar, dan post-truth, yaitu keadaan ketika emosi dan keyakinan pribadi lebih memengaruhi opini daripada fakta objektif. Sikap yang tepat adalah berpikir kritis, memeriksa kebenaran informasi, menjaga toleransi, dan menerapkan gotong royong.",
+        "UUD 1945 adalah konstitusi tertulis dan hukum dasar penyelenggaraan negara. Konstitusi mengatur kekuasaan negara, hak warga negara, dan hubungan antarlembaga negara. Karena itu, aturan sekolah harus sejalan dengan hukum yang lebih tinggi dan tidak boleh menghilangkan hak berpendapat secara sewenang-wenang."
       ],
       "points": [
         "Fakta: naskah dapat dibaca, stempel ada, dan tidak ada sanksi tertulis.",
         "Opini: 'seharusnya diubah' dan rasa takut adalah tanggapan pribadi yang sah, tetapi bukan pembuktian.",
-        "Dugaan: 'pasti ada yang tidak suka' tidak bisa dijadikan dasar keputusan tanpa bukti.",
-        "Tidak relevan: struk kantin dan jadwal lapangan banjir hanya pengganggu penyelidikan."
+        "Dugaan/hoaks: 'pasti ada yang tidak suka' dan pesan berantai tanpa bukti tidak bisa dijadikan dasar keputusan.",
+        "Tidak relevan: struk kantin tidak menjelaskan pencabutan tulisan.",
+        "Pancasila dan demokrasi menuntut musyawarah, keterbukaan, dan perlakuan adil."
       ]
     }
   }

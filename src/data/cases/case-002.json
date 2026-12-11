@@ -2,7 +2,391 @@
   "id": "case-002",
   "code": "CASE 002",
   "title": "THE MISSING MANDATE",
-  "topic": "Demokrasi, pemilu, kedaulatan rakyat, partisipasi masyarakat",
-  "locked": true,
-  "status": "segera hadir"
+  "titleId": "Mandat yang Hilang",
+  "difficulty": "Menengah",
+  "topic": "Demokrasi, pemilu, kedaulatan rakyat, dan partisipasi masyarakat",
+  "summary": "Hasil pemilihan OSIS sudah diumumkan, tetapi surat keputusan menetapkan nama yang berbeda. Apakah ini kekeliruan administrasi atau pengabaian prinsip demokrasi?",
+  "brief": [
+    "SMA Negeri 9 menggelar pemilihan ketua OSIS. Setelah penghitungan suara, kandidat A dinyatakan memperoleh suara terbanyak dan hasilnya diumumkan di depan siswa.",
+    "Beberapa hari kemudian, surat keputusan sekolah menetapkan kandidat B sebagai ketua OSIS. Dokumen rekap dan berita acara tidak sesuai dengan keputusan itu. Sebuah pesan berantai menyebut proses pemilihan telah diatur.",
+    "Sebagai penyelidik civic, kamu harus memeriksa dokumen, memisahkan fakta dari hoaks, dan menentukan apakah prinsip demokrasi serta kesepakatan telah diabaikan."
+  ],
+  "chronology": [
+    {
+      "time": "07.30",
+      "event": "Pendaftaran kandidat ketua OSIS dibuka."
+    },
+    {
+      "time": "09.00",
+      "event": "Pemungutan suara dimulai di aula sekolah."
+    },
+    {
+      "time": "11.00",
+      "event": "Penghitungan suara selesai; kandidat A memperoleh suara terbanyak."
+    },
+    {
+      "time": "13.00",
+      "event": "Hasil pemilihan diumumkan kepada siswa."
+    },
+    {
+      "time": "Besok 08.00",
+      "event": "Surat keputusan menetapkan kandidat B sebagai ketua OSIS."
+    },
+    {
+      "time": "Besok 10.00",
+      "event": "Pesan berantai menyebut 'hasil pemilihan sudah diatur'."
+    }
+  ],
+  "crossword": {
+    "rows": 17,
+    "cols": 17,
+    "secretCode": "RAKYAT",
+    "secretCodeInstruction": "Enam kotak bertanda khusus berisi huruf kode. Susun hurufnya berdasarkan nomor kecil di sudut kotak untuk membuka dokumen yang disita.",
+    "entries": [
+      {
+        "number": 1,
+        "answer": "KEWAJIBAN",
+        "direction": "down",
+        "row": 1,
+        "col": 1,
+        "clue": "Sesuatu yang harus dilakukan warga negara.",
+        "hint": "Pasangan dari hak."
+      },
+      {
+        "number": 2,
+        "answer": "PARTISIPASI",
+        "direction": "down",
+        "row": 1,
+        "col": 12,
+        "clue": "Keikutsertaan warga dalam penyelenggaraan pemerintahan.",
+        "hint": "Bisa melalui pemilu dan musyawarah."
+      },
+      {
+        "number": 3,
+        "answer": "ADIL",
+        "direction": "across",
+        "row": 2,
+        "col": 12,
+        "clue": "Sesuai dengan hak dan kewajiban yang seimbang.",
+        "hint": "Salah satu nilai Pancasila."
+      },
+      {
+        "number": 4,
+        "answer": "HAK",
+        "direction": "down",
+        "row": 3,
+        "col": 9,
+        "clue": "Sesuatu yang dimiliki warga negara dan wajib dihormati.",
+        "hint": "Berpasangan dengan kewajiban."
+      },
+      {
+        "number": 5,
+        "answer": "KESEPAKATAN",
+        "direction": "across",
+        "row": 4,
+        "col": 4,
+        "clue": "Hasil musyawarah yang disetujui bersama.",
+        "hint": "Membantu menyelesaikan perbedaan."
+      },
+      {
+        "number": 6,
+        "answer": "KEDAULATAN",
+        "direction": "down",
+        "row": 6,
+        "col": 5,
+        "clue": "Kekuasaan tertinggi yang dalam demokrasi dipegang rakyat.",
+        "hint": "Berkaitan dengan rakyat."
+      },
+      {
+        "number": 7,
+        "answer": "HOAKS",
+        "direction": "down",
+        "row": 6,
+        "col": 7,
+        "clue": "Informasi palsu yang disebarkan seolah-olah benar.",
+        "hint": "Jangan langsung dipercaya."
+      },
+      {
+        "number": 8,
+        "answer": "DEMOKRASI",
+        "direction": "across",
+        "row": 7,
+        "col": 4,
+        "clue": "Sistem pemerintahan yang menempatkan rakyat sebagai pemegang kedaulatan.",
+        "hint": "Rakyat memiliki hak berpartisipasi."
+      },
+      {
+        "number": 9,
+        "answer": "NORMA",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "clue": "Aturan atau pedoman perilaku dalam masyarakat.",
+        "hint": "Penting untuk ketertiban."
+      },
+      {
+        "number": 10,
+        "answer": "HUKUM",
+        "direction": "down",
+        "row": 10,
+        "col": 14,
+        "clue": "Aturan yang mengikat dan harus dipatuhi.",
+        "hint": "Supremasi hukum adalah prinsip demokrasi."
+      },
+      {
+        "number": 11,
+        "answer": "PEMILU",
+        "direction": "across",
+        "row": 11,
+        "col": 9,
+        "clue": "Cara rakyat memilih wakilnya.",
+        "hint": "Bagian dari partisipasi demokratis."
+      },
+      {
+        "number": 12,
+        "answer": "RAKYAT",
+        "direction": "across",
+        "row": 12,
+        "col": 1,
+        "clue": "Pemegang kedaulatan dalam sistem demokrasi.",
+        "hint": "Menjadi kode rahasia kasus ini."
+      },
+      {
+        "number": 13,
+        "answer": "MUSYAWARAH",
+        "direction": "across",
+        "row": 14,
+        "col": 1,
+        "clue": "Cara mencapai kesepakatan melalui perundingan.",
+        "hint": "Mengutamakan kesepakatan bersama."
+      }
+    ],
+    "specialCells": [
+      {
+        "order": 1,
+        "row": 9,
+        "col": 3
+      },
+      {
+        "order": 2,
+        "row": 9,
+        "col": 5
+      },
+      {
+        "order": 3,
+        "row": 9,
+        "col": 7
+      },
+      {
+        "order": 4,
+        "row": 14,
+        "col": 4
+      },
+      {
+        "order": 5,
+        "row": 4,
+        "col": 9
+      },
+      {
+        "order": 6,
+        "row": 12,
+        "col": 6
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "EV-01",
+      "label": "Bukti A-01",
+      "type": "Dokumen",
+      "title": "Berita acara penghitungan suara",
+      "body": "Berita acara mencatat perolehan suara: kandidat A memperoleh suara terbanyak, disusul kandidat B. Dokumen ditandatangani panitia dan saksi.",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Isi berita acara dapat diperiksa langsung dan menjadi catatan resmi hasil pemilihan."
+    },
+    {
+      "id": "EV-02",
+      "label": "Bukti A-02",
+      "type": "Dokumen",
+      "title": "Surat keputusan penetapan ketua OSIS",
+      "body": "Surat keputusan menetapkan kandidat B sebagai ketua OSIS. Tidak ada penjelasan mengapa hasil berita acara tidak dipakai.",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Keberadaan surat dan isinya dapat diverifikasi; yang perlu dipertanyakan adalah kesesuaiannya dengan hasil pemilihan."
+    },
+    {
+      "id": "EV-03",
+      "label": "Bukti A-03",
+      "type": "Dokumen",
+      "title": "Rekapitulasi suara",
+      "body": "Rekap suara menunjukkan angka yang sama dengan berita acara: kandidat A unggul atas kandidat B.",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Rekap memperkuat berita acara dan dapat dicocokkan dengan surat keputusan."
+    },
+    {
+      "id": "EV-04",
+      "label": "Bukti B-01",
+      "type": "Pesan",
+      "title": "Pesan panitia: 'hasil sudah diatur'",
+      "body": "\"Sudah diatur dari awal, jadi jangan berharap banyak.\" Pesan dikirim tanpa menyebut sumber atau bukti.",
+      "classification": "speculation",
+      "isRedHerring": false,
+      "note": "Klaim tanpa bukti adalah dugaan, bukan fakta. Informasi seperti ini perlu diverifikasi."
+    },
+    {
+      "id": "EV-05",
+      "label": "Bukti B-02",
+      "type": "Pesan",
+      "title": "Opini siswa di grup kelas",
+      "body": "\"Menurutku pemilihan ini tidak adil, tapi aku belum tahu dokumennya.\"",
+      "classification": "opinion",
+      "isRedHerring": false,
+      "note": "Kalimat ini merupakan penilaian pribadi, bukan bukti objektif."
+    },
+    {
+      "id": "EV-06",
+      "label": "Bukti C-01",
+      "type": "Pesan",
+      "title": "Hoaks tentang kertas suara",
+      "body": "\"Kertas suara dibakar setelah pemungutan suara!\" Pesan diteruskan tanpa foto, sumber, atau saksi.",
+      "classification": "speculation",
+      "isRedHerring": false,
+      "note": "Pesan berantai tanpa bukti adalah contoh hoaks dan post-truth; jangan disebarkan sebelum diverifikasi."
+    },
+    {
+      "id": "EV-07",
+      "label": "Bukti C-02",
+      "type": "Pernyataan",
+      "title": "Kesaksian saksi pemilihan",
+      "body": "\"Saya melihat langsung penghitungan suara. Kandidat A memang memperoleh suara terbanyak.\"",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Kesaksian dapat dicocokkan dengan berita acara dan rekap suara."
+    },
+    {
+      "id": "EV-08",
+      "label": "Bukti A-04",
+      "type": "Dokumen",
+      "title": "Tata tertib pemilihan OSIS",
+      "body": "Tata tertib menyebut hasil pemilihan dituangkan dalam berita acara dan keputusan harus mengikuti hasil tersebut.",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Aturan tertulis menjadi dasar untuk menilai kesesuaian keputusan."
+    },
+    {
+      "id": "EV-09",
+      "label": "Bukti X-01",
+      "type": "Dokumen",
+      "title": "Struk belanja konsumsi rapat",
+      "body": "Struk pembelian air mineral dan snack untuk rapat panitia sebesar Rp45.000.",
+      "classification": "irrelevant",
+      "isRedHerring": true,
+      "note": "Struk ini tidak menjelaskan ketidaksesuaian hasil pemilihan."
+    },
+    {
+      "id": "EV-10",
+      "label": "Bukti X-02",
+      "type": "Dokumen",
+      "title": "Jadwal lomba class meeting",
+      "body": "Jadwal lomba class meeting minggu depan, termasuk futsal dan cerdas cermat.",
+      "classification": "irrelevant",
+      "isRedHerring": true,
+      "note": "Jadwal lomba tidak berkaitan dengan dokumen pemilihan."
+    },
+    {
+      "id": "EV-11",
+      "label": "Bukti D-01",
+      "type": "Pernyataan",
+      "title": "Dugaan seorang siswa",
+      "body": "\"Pasti ada tekanan dari pembina, makanya keputusan berubah.\"",
+      "classification": "speculation",
+      "isRedHerring": false,
+      "note": "Kata 'pasti' tanpa bukti pendukung menandakan dugaan, bukan fakta."
+    },
+    {
+      "id": "EV-12",
+      "label": "Bukti A-05",
+      "type": "Dokumen",
+      "title": "Nota klarifikasi (terkunci)",
+      "body": "Catatan rapat klarifikasi: panitia diminta 'menyesuaikan keputusan dengan hasil yang sah'. Di bawahnya ada coretan: kode pembuka berkaitan dengan pemegang kedaulatan.",
+      "classification": "fact",
+      "isRedHerring": false,
+      "lockedByCode": true,
+      "note": "Dokumen ini terbuka setelah kode rahasia dari kotak khusus TTS dimasukkan."
+    }
+  ],
+  "verdict": {
+    "instruction": "Pilih satu jawaban paling tepat untuk setiap pertanyaan. Kamu baru bisa melihat pembahasan setelah semua jawaban dikirim.",
+    "questions": [
+      {
+        "id": "VQ-1",
+        "question": "Apa yang sebenarnya terjadi?",
+        "options": [
+          "Kandidat B menang mutlak dan keputusan sudah sesuai berita acara.",
+          "Hasil penghitungan menunjukkan kandidat A memperoleh suara terbanyak, tetapi surat keputusan menetapkan kandidat B.",
+          "Pemilihan dibatalkan karena semua siswa menolak kedua kandidat.",
+          "Tidak ada dokumen yang dapat diperiksa."
+        ],
+        "correct": 1,
+        "explanation": "Berita acara, rekap, dan kesaksian menunjukkan kandidat A unggul, sedangkan surat keputusan menetapkan kandidat B."
+      },
+      {
+        "id": "VQ-2",
+        "question": "Prinsip demokrasi apa yang paling berkaitan?",
+        "options": [
+          "Kedaulatan rakyat, pemilihan umum yang demokratis, partisipasi, dan supremasi hukum.",
+          "Persatuan sehingga perbedaan pendapat harus ditiadakan.",
+          "Kekuasaan mutlak satu orang tanpa musyawarah.",
+          "Kebebasan tanpa aturan dan tanpa tanggung jawab."
+        ],
+        "correct": 0,
+        "explanation": "Pemilihan wakil rakyat dan penghormatan pada hasil yang sah merupakan bagian dari kedaulatan rakyat, partisipasi, dan supremasi hukum."
+      },
+      {
+        "id": "VQ-3",
+        "question": "Mengapa kesesuaian dokumen penting dalam kasus ini?",
+        "options": [
+          "Karena dokumen hanya formalitas tanpa akibat.",
+          "Karena dokumen boleh diubah siapa saja.",
+          "Karena dokumen harus mencatat hasil kesepakatan secara jujur agar keputusan dapat dipertanggungjawabkan.",
+          "Karena dokumen hanya diperlukan untuk lomba."
+        ],
+        "correct": 2,
+        "explanation": "Norma dan kesepakatan menuntut pencatatan yang jujur. Keputusan harus dapat dipertanggungjawabkan berdasarkan dokumen yang sah."
+      },
+      {
+        "id": "VQ-4",
+        "question": "Bagaimana penyelesaian yang tepat?",
+        "options": [
+          "Membiarkan keputusan karena yang penting sudah ditetapkan.",
+          "Membuka berita acara dan rekap suara, menggelar musyawarah klarifikasi, serta memperbaiki keputusan sesuai hasil yang sah.",
+          "Menyebarkan pesan berantai agar semua siswa marah.",
+          "Mengulang pemilihan tanpa aturan dan tanpa pengawasan."
+        ],
+        "correct": 1,
+        "explanation": "Penyelesaian demokratis dilakukan dengan membuka data, bermusyawarah, dan memperbaiki keputusan berdasarkan hasil yang sah."
+      }
+    ],
+    "material": {
+      "title": "Catatan materi: demokrasi, partisipasi, dan kesepakatan",
+      "paragraphs": [
+        "Demokrasi adalah sistem pemerintahan yang menempatkan rakyat sebagai pemegang kedaulatan. Rakyat memiliki hak untuk berpartisipasi dalam penyelenggaraan pemerintahan, antara lain melalui pemilihan umum, musyawarah, dan pengawasan.",
+        "Prinsip kehidupan demokratis meliputi persamaan kedudukan warga negara, kebebasan menyampaikan pendapat, menghormati hak orang lain, musyawarah untuk mencapai kesepakatan, pemilihan umum yang demokratis, dan supremasi hukum.",
+        "Partisipasi warga dapat dilakukan dengan mengikuti pemilihan umum, menyampaikan pendapat secara bertanggung jawab, mengikuti musyawarah, mengawasi jalannya pemerintahan, dan mematuhi peraturan perundang-undangan.",
+        "Norma adalah aturan atau pedoman perilaku. Kesepakatan bersama diperlukan untuk menciptakan ketertiban, menghormati hak setiap orang, dan menyelesaikan perbedaan pendapat. Dokumen pemilihan menjadi bukti bahwa kesepakatan dicatat dan dipertanggungjawabkan.",
+        "Pemilihan umum yang demokratis adalah bagian dari partisipasi rakyat. Hasil pemilihan harus dihormati dan keputusan yang diambil tidak boleh bertentangan dengan hasil yang sah.",
+        "Hoaks dan post-truth dapat merusak kepercayaan pada proses demokrasi. Warga perlu berpikir kritis, memeriksa sumber informasi, dan tidak menyebarkan kabar yang belum terbukti.",
+        "Penyelesaian masalah demokratis mengutamakan musyawarah, keterbukaan dokumen, dan supremasi hukum agar keputusan dapat diterima dan dipertanggungjawabkan."
+      ],
+      "points": [
+        "Fakta: berita acara, rekap, dan kesaksian menunjukkan kandidat A unggul.",
+        "Opini: penilaian siswa bahwa pemilihan tidak adil adalah pendapat pribadi.",
+        "Dugaan/hoaks: tuduhan \"sudah diatur\" dan \"kertas suara dibakar\" tidak didukung bukti.",
+        "Tidak relevan: struk konsumsi dan jadwal class meeting tidak menjelaskan hasil pemilihan.",
+        "Penyelesaian: buka dokumen, musyawarah, dan perbaiki keputusan sesuai hasil sah."
+      ]
+    }
+  }
 }

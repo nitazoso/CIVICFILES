@@ -1,4 +1,5 @@
 import { readRaw, removeRaw, writeRaw, STORAGE_KEY } from '../utils/storage.js';
+import { CASES } from '../data/cases/index.js';
 
 function defaultCaseProgress() {
   return {
@@ -21,13 +22,25 @@ function defaultCaseProgress() {
   };
 }
 
+function defaultProgress() {
+  return Object.fromEntries(CASES.map((item) => [item.id, defaultCaseProgress()]));
+}
+
+function mergeCaseProgress(base, saved) {
+  return {
+    ...base,
+    ...(saved ?? {}),
+    crossword: { ...base.crossword, ...(saved?.crossword ?? {}) },
+    evidence: { ...base.evidence, ...(saved?.evidence ?? {}) },
+    verdict: { ...base.verdict, ...(saved?.verdict ?? {}) },
+  };
+}
+
 export function defaultState() {
   return {
     nickname: '',
     settings: { showHints: true, reducedMotion: false },
-    progress: {
-      'case-001': defaultCaseProgress(),
-    },
+    progress: defaultProgress(),
     leaderboard: [],
     history: [],
   };
@@ -39,18 +52,18 @@ export function loadState() {
     const raw = readRaw();
     if (!raw) return fallback;
     const parsed = JSON.parse(raw);
+    const savedProgress = parsed.progress ?? {};
+    const progress = Object.fromEntries(
+      CASES.map((item) => [
+        item.id,
+        mergeCaseProgress(fallback.progress[item.id], savedProgress[item.id]),
+      ]),
+    );
     return {
       ...fallback,
       ...parsed,
       settings: { ...fallback.settings, ...(parsed.settings ?? {}) },
-      progress: {
-        ...fallback.progress,
-        ...(parsed.progress ?? {}),
-        'case-001': {
-          ...fallback.progress['case-001'],
-          ...(parsed.progress?.['case-001'] ?? {}),
-        },
-      },
+      progress,
       leaderboard: Array.isArray(parsed.leaderboard) ? parsed.leaderboard : [],
       history: Array.isArray(parsed.history) ? parsed.history : [],
     };

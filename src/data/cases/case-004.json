@@ -2,7 +2,386 @@
   "id": "case-004",
   "code": "CASE 004",
   "title": "THE BROKEN AUTHORITY",
-  "topic": "Lembaga negara, konstitusi, pembagian kekuasaan, checks and balances",
-  "locked": true,
-  "status": "segera hadir"
+  "titleId": "Kewenangan yang Retak",
+  "difficulty": "Menengah",
+  "topic": "Konstitusi, hierarki peraturan, pembatasan kekuasaan, dan lembaga",
+  "summary": "Pengurus organisasi sekolah mengambil keputusan besar tanpa musyawarah. Apakah keputusan itu masih dalam batas kewenangan?",
+  "brief": [
+    "Badan Pengurus Harian OSIS memutuskan mengubah aturan penggunaan dana kegiatan tanpa membahasnya di rapat anggota. Keputusan itu dituangkan dalam surat keputusan.",
+    "Anggaran dasar organisasi menyebut perubahan anggaran harus melalui musyawarah anggota. Sebagian anggota mempertanyakan dasar kewenangan pengurus.",
+    "Sebagai penyelidik civic, kamu harus menelusuri dasar aturan, hierarki keputusan, dan batas kekuasaan."
+  ],
+  "chronology": [
+    {
+      "time": "Senin 09.00",
+      "event": "Pengurus menggelar rapat internal tanpa mengundang anggota."
+    },
+    {
+      "time": "Senin 11.00",
+      "event": "Surat keputusan perubahan penggunaan dana ditandatangani."
+    },
+    {
+      "time": "Selasa 08.00",
+      "event": "Anggota menerima salinan surat keputusan."
+    },
+    {
+      "time": "Selasa 09.00",
+      "event": "Seorang anggota mempertanyakan dasar kewenangan pengurus."
+    },
+    {
+      "time": "Selasa 10.00",
+      "event": "Pesan berantai menyebut dana organisasi hilang."
+    },
+    {
+      "time": "Rabu 13.00",
+      "event": "Rapat klarifikasi digelar untuk memeriksa dokumen."
+    }
+  ],
+  "crossword": {
+    "rows": 17,
+    "cols": 17,
+    "secretCode": "HUKUM",
+    "secretCodeInstruction": "Lima kotak bertanda khusus berisi huruf kode. Susun hurufnya berdasarkan nomor kecil di sudut kotak untuk membuka dokumen yang disita.",
+    "entries": [
+      {
+        "number": 1,
+        "answer": "HUKUM",
+        "direction": "down",
+        "row": 1,
+        "col": 6,
+        "clue": "Aturan yang mengikat dan harus dipatuhi.",
+        "hint": "Supremasi hukum adalah prinsip demokrasi."
+      },
+      {
+        "number": 2,
+        "answer": "HIERARKI",
+        "direction": "down",
+        "row": 2,
+        "col": 2,
+        "clue": "Tingkatan atau urutan peraturan perundang-undangan.",
+        "hint": "Dari UUD sampai peraturan daerah."
+      },
+      {
+        "number": 3,
+        "answer": "UUD",
+        "direction": "across",
+        "row": 2,
+        "col": 6,
+        "clue": "Singkatan Undang-Undang Dasar.",
+        "hint": "Hukum dasar tertulis Indonesia."
+      },
+      {
+        "number": 4,
+        "answer": "KONSTITUSI",
+        "direction": "down",
+        "row": 3,
+        "col": 12,
+        "clue": "Hukum dasar yang mengatur kekuasaan negara dan hak warga.",
+        "hint": "Bisa tertulis atau tidak tertulis."
+      },
+      {
+        "number": 5,
+        "answer": "PERATURAN",
+        "direction": "across",
+        "row": 4,
+        "col": 1,
+        "clue": "Aturan tertulis yang disusun sesuai hierarki.",
+        "hint": "Di bawah undang-undang."
+      },
+      {
+        "number": 6,
+        "answer": "NEGARA",
+        "direction": "down",
+        "row": 4,
+        "col": 9,
+        "clue": "Organisasi politik berdaulat yang memiliki wilayah dan rakyat.",
+        "hint": "Memiliki pemerintahan."
+      },
+      {
+        "number": 7,
+        "answer": "KEKUASAAN",
+        "direction": "down",
+        "row": 7,
+        "col": 5,
+        "clue": "Wewenang untuk memerintah; harus dibatasi konstitusi.",
+        "hint": "Perlu pengawasan."
+      },
+      {
+        "number": 8,
+        "answer": "DEMOKRASI",
+        "direction": "across",
+        "row": 8,
+        "col": 4,
+        "clue": "Sistem yang menempatkan rakyat sebagai pemegang kedaulatan.",
+        "hint": "Rakyat berpartisipasi."
+      },
+      {
+        "number": 9,
+        "answer": "REALITAS",
+        "direction": "down",
+        "row": 8,
+        "col": 15,
+        "clue": "Dimensi ideologi yang mencerminkan kenyataan masyarakat.",
+        "hint": "Berpasangan dengan idealitas dan normatif."
+      },
+      {
+        "number": 10,
+        "answer": "ADIL",
+        "direction": "across",
+        "row": 11,
+        "col": 5,
+        "clue": "Sesuai dengan hak dan kewajiban yang seimbang.",
+        "hint": "Salah satu nilai Pancasila."
+      },
+      {
+        "number": 11,
+        "answer": "NILAI",
+        "direction": "across",
+        "row": 12,
+        "col": 11,
+        "clue": "Sesuatu yang dianggap penting dan menjadi pedoman.",
+        "hint": "Ada nilai dasar, instrumental, dan praksis."
+      },
+      {
+        "number": 12,
+        "answer": "NORMATIF",
+        "direction": "across",
+        "row": 13,
+        "col": 1,
+        "clue": "Dimensi ideologi yang diwujudkan dalam aturan dan norma.",
+        "hint": "Berpasangan dengan idealitas dan realitas."
+      },
+      {
+        "number": 13,
+        "answer": "AMANDEMEN",
+        "direction": "across",
+        "row": 15,
+        "col": 2,
+        "clue": "Perubahan terhadap konstitusi.",
+        "hint": "UUD 1945 mengalami empat kali perubahan."
+      }
+    ],
+    "specialCells": [
+      {
+        "order": 1,
+        "row": 2,
+        "col": 2
+      },
+      {
+        "order": 2,
+        "row": 2,
+        "col": 7
+      },
+      {
+        "order": 3,
+        "row": 7,
+        "col": 5
+      },
+      {
+        "order": 4,
+        "row": 10,
+        "col": 12
+      },
+      {
+        "order": 5,
+        "row": 13,
+        "col": 4
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "EV-01",
+      "label": "Bukti A-01",
+      "type": "Dokumen",
+      "title": "Surat keputusan pengurus",
+      "body": "Surat keputusan mengubah penggunaan dana kegiatan. Surat ditandatangani pengurus tanpa lampiran hasil musyawarah anggota.",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Keberadaan dan isi surat dapat diverifikasi; yang perlu dinilai adalah kesesuaiannya dengan anggaran dasar."
+    },
+    {
+      "id": "EV-02",
+      "label": "Bukti A-02",
+      "type": "Dokumen",
+      "title": "Anggaran dasar organisasi",
+      "body": "Anggaran dasar menyebut perubahan anggaran harus dibahas dan disetujui dalam musyawarah anggota.",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Anggaran dasar menjadi aturan tertinggi organisasi dan dasar menilai kewenangan pengurus."
+    },
+    {
+      "id": "EV-03",
+      "label": "Bukti A-03",
+      "type": "Dokumen",
+      "title": "Notulen rapat pengurus",
+      "body": "Notulen mencatat rapat hanya dihadiri pengurus. Tidak ada agenda musyawarah anggota.",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Notulen membuktikan keputusan diambil tanpa prosedur yang diatur."
+    },
+    {
+      "id": "EV-04",
+      "label": "Bukti B-01",
+      "type": "Pernyataan",
+      "title": "Kesaksian anggota",
+      "body": "\"Saya baru tahu keputusan itu setelah surat dibagikan. Kami tidak diajak musyawarah.\"",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Kesaksian dapat dicocokkan dengan notulen dan surat keputusan."
+    },
+    {
+      "id": "EV-05",
+      "label": "Bukti B-02",
+      "type": "Pesan",
+      "title": "Opini anggota di grup",
+      "body": "\"Menurutku pengurus pasti punya maksud buruk.\"",
+      "classification": "opinion",
+      "isRedHerring": false,
+      "note": "Kalimat ini adalah penilaian pribadi, bukan bukti penyalahgunaan."
+    },
+    {
+      "id": "EV-06",
+      "label": "Bukti C-01",
+      "type": "Pesan",
+      "title": "Hoaks tentang dana hilang",
+      "body": "\"Dana organisasi hilang semua!\" Pesan diteruskan tanpa bukti atau laporan resmi.",
+      "classification": "speculation",
+      "isRedHerring": false,
+      "note": "Klaim tanpa bukti adalah contoh hoaks dan post-truth; perlu diverifikasi dengan dokumen."
+    },
+    {
+      "id": "EV-07",
+      "label": "Bukti A-04",
+      "type": "Dokumen",
+      "title": "Catatan kas organisasi",
+      "body": "Catatan kas menunjukkan saldo masih ada dan pengeluaran tercatat. Tidak ada bukti dana hilang.",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Catatan kas membantah hoaks tentang dana hilang."
+    },
+    {
+      "id": "EV-08",
+      "label": "Bukti A-05",
+      "type": "Dokumen",
+      "title": "Laporan pertanggungjawaban sebelumnya",
+      "body": "Laporan sebelumnya disusun dan disetujui melalui musyawarah anggota.",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Laporan ini menunjukkan prosedur yang seharusnya diikuti."
+    },
+    {
+      "id": "EV-09",
+      "label": "Bukti X-01",
+      "type": "Dokumen",
+      "title": "Menu rapat",
+      "body": "Daftar makanan untuk rapat pengurus: nasi kotak dan air mineral.",
+      "classification": "irrelevant",
+      "isRedHerring": true,
+      "note": "Menu rapat tidak menjelaskan kewenangan atau penyalahgunaan."
+    },
+    {
+      "id": "EV-10",
+      "label": "Bukti X-02",
+      "type": "Dokumen",
+      "title": "Jadwal latihan",
+      "body": "Jadwal latihan basket dan paduan suara minggu ini.",
+      "classification": "irrelevant",
+      "isRedHerring": true,
+      "note": "Jadwal latihan tidak berkaitan dengan keputusan dana."
+    },
+    {
+      "id": "EV-11",
+      "label": "Bukti D-01",
+      "type": "Pernyataan",
+      "title": "Dugaan adanya pihak luar",
+      "body": "\"Pasti ada pihak luar yang menyuruh pengurus mengambil keputusan itu.\"",
+      "classification": "speculation",
+      "isRedHerring": false,
+      "note": "Kata 'pasti' tanpa bukti menunjukkan dugaan, bukan fakta."
+    },
+    {
+      "id": "EV-12",
+      "label": "Bukti A-06",
+      "type": "Dokumen",
+      "title": "Nota putusan klarifikasi (terkunci)",
+      "body": "Nota klarifikasi: keputusan harus mengikuti aturan yang lebih tinggi dan disetujui anggota. Di bawahnya ada coretan: kode pembuka berkaitan dengan aturan yang mengikat.",
+      "classification": "fact",
+      "isRedHerring": false,
+      "lockedByCode": true,
+      "note": "Dokumen ini terbuka setelah kode rahasia dari kotak khusus TTS dimasukkan."
+    }
+  ],
+  "verdict": {
+    "instruction": "Pilih satu jawaban paling tepat untuk setiap pertanyaan. Kamu baru bisa melihat pembahasan setelah semua jawaban dikirim.",
+    "questions": [
+      {
+        "id": "VQ-1",
+        "question": "Apa yang sebenarnya terjadi?",
+        "options": [
+          "Pengurus mengubah dana sesuai hasil musyawarah anggota.",
+          "Pengurus mengambil keputusan perubahan dana tanpa musyawarah anggota, padahal anggaran dasar mengatur prosedur itu.",
+          "Semua anggota menyetujui keputusan tanpa rapat.",
+          "Dana organisasi terbukti hilang seluruhnya."
+        ],
+        "correct": 1,
+        "explanation": "Notulen dan kesaksian menunjukkan keputusan diambil tanpa musyawarah, bertentangan dengan anggaran dasar."
+      },
+      {
+        "id": "VQ-2",
+        "question": "Dasar apa yang seharusnya dipakai dalam keputusan tersebut?",
+        "options": [
+          "Keinginan pribadi pengurus.",
+          "Pesan berantai di grup.",
+          "Anggaran dasar dan aturan yang lebih tinggi sebagai dasar keputusan, bukan keinginan pribadi pengurus.",
+          "Jadwal latihan ekstrakurikuler."
+        ],
+        "correct": 2,
+        "explanation": "Keputusan organisasi harus berdasar aturan yang berlaku, terutama anggaran dasar dan aturan yang lebih tinggi."
+      },
+      {
+        "id": "VQ-3",
+        "question": "Mengapa hierarki peraturan penting?",
+        "options": [
+          "Agar aturan yang lebih rendah tidak bertentangan dengan aturan yang lebih tinggi.",
+          "Agar semua orang bebas membuat aturan sendiri.",
+          "Agar dokumen tidak perlu ditulis.",
+          "Agar keputusan bisa diubah tanpa dasar."
+        ],
+        "correct": 0,
+        "explanation": "Hierarki peraturan menjaga agar aturan yang lebih rendah tidak melanggar aturan yang lebih tinggi."
+      },
+      {
+        "id": "VQ-4",
+        "question": "Bagaimana penyelesaian yang tepat?",
+        "options": [
+          "Membiarkan keputusan karena pengurus sudah menandatangani.",
+          "Menyebarkan hoaks agar pengurus mundur.",
+          "Menghapus semua catatan kas.",
+          "Membatalkan keputusan yang menyimpang, menggelar musyawarah anggota, dan menyusun keputusan sesuai anggaran dasar."
+        ],
+        "correct": 3,
+        "explanation": "Penyelesaian yang tepat adalah mengembalikan keputusan pada prosedur, aturan yang lebih tinggi, dan musyawarah anggota."
+      }
+    ],
+    "material": {
+      "title": "Catatan materi: konstitusi, hierarki aturan, dan batas kekuasaan",
+      "paragraphs": [
+        "Konstitusi adalah hukum dasar yang menjadi landasan penyelenggaraan suatu negara. Konstitusi mengatur kekuasaan negara, hak warga negara, dan hubungan antarlembaga negara. Konstitusi tertulis tercantum dalam dokumen resmi, sedangkan konstitusi tidak tertulis berupa kebiasaan ketatanegaraan atau konvensi.",
+        "Di Indonesia, UUD 1945 berlaku sejak 18 Agustus 1945. Setelah periode Konstitusi RIS dan UUDS 1950, UUD 1945 berlaku kembali melalui Dekrit Presiden 5 Juli 1959. UUD 1945 kemudian mengalami empat tahap amandemen pada 1999, 2000, 2001, dan 2002.",
+        "Hierarki peraturan perundang-undangan di Indonesia antara lain: UUD NRI Tahun 1945, Ketetapan MPR, Undang-Undang/Peraturan Pemerintah Pengganti Undang-Undang, Peraturan Pemerintah, Peraturan Presiden, Peraturan Daerah Provinsi, dan Peraturan Daerah Kabupaten/Kota.",
+        "Amandemen adalah perubahan terhadap konstitusi. Tujuan perubahan antara lain memperkuat demokrasi, membatasi kekuasaan, memperjelas kewenangan lembaga negara, dan menjamin hak asasi manusia.",
+        "Dimensi ideologi Pancasila meliputi dimensi idealitas (cita-cita), normatif (aturan dan norma), dan realitas (kenyataan masyarakat). Nilai dasar Pancasila dijabarkan dalam nilai instrumental berupa peraturan, lalu diterapkan sebagai nilai praksis dalam kehidupan sehari-hari.",
+        "Kekuasaan perlu dibatasi oleh aturan dan diawasi agar tidak disalahgunakan. Supremasi hukum berarti hukum menjadi acuan tertinggi, bukan keinginan pribadi atau kelompok.",
+        "Dalam organisasi sekolah, anggaran dasar berperan seperti konstitusi: keputusan pengurus harus sesuai dengan aturan yang lebih tinggi dan melalui musyawarah anggota."
+      ],
+      "points": [
+        "Fakta: surat keputusan, anggaran dasar, notulen, catatan kas, dan kesaksian dapat diperiksa.",
+        "Opini: penilaian bahwa pengurus \"pasti punya maksud buruk\" adalah pendapat pribadi.",
+        "Dugaan/hoaks: tuduhan dana hilang dan pihak luar tidak didukung bukti.",
+        "Tidak relevan: menu rapat dan jadwal latihan tidak menjelaskan keputusan dana.",
+        "Penyelesaian: patuhi hierarki aturan, musyawarah anggota, dan batasi kekuasaan dengan pengawasan."
+      ]
+    }
+  }
 }

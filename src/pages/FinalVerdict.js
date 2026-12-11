@@ -2,9 +2,9 @@ import { pageShell } from '../components/ui.js';
 import { navigate } from '../router.js';
 import { loadState, updateState } from '../engine/GameState.js';
 import { delegate, escapeHtml, qs } from '../utils/helpers.js';
-import caseData from '../data/cases/case-001.json';
+import { casePath } from '../data/cases/index.js';
 
-export function render(state) {
+export function render(state, caseData) {
   const progress = state.progress[caseData.id];
   const submitted = progress.verdict.submitted;
   const { verdict } = caseData;
@@ -71,7 +71,7 @@ export function render(state) {
   });
 }
 
-export function bind(root) {
+export function bind(root, _state, caseData) {
   delegate(root, '[data-answer]', 'click', (_event, button) => {
     updateState((state) => {
       const progress = state.progress[caseData.id];
@@ -90,7 +90,7 @@ export function bind(root) {
     );
     if (!answered) {
       const error = qs('[data-error]', root);
-      error.textContent = 'Jawab keempat pertanyaan terlebih dahulu.';
+      error.textContent = `Jawab semua ${caseData.verdict.questions.length} pertanyaan terlebih dahulu.`;
       error.hidden = false;
       return;
     }
@@ -103,11 +103,15 @@ export function bind(root) {
       target.verdict.submitted = true;
       return current;
     });
-    navigate('verdict');
+    navigate(casePath('verdict', caseData.id));
   });
 
-  qs('[data-action="next"]', root)?.addEventListener('click', () => navigate('result'));
-  qs('[data-action="back"]', root)?.addEventListener('click', () => navigate('board'));
+  qs('[data-action="next"]', root)?.addEventListener('click', () =>
+    navigate(casePath('result', caseData.id)),
+  );
+  qs('[data-action="back"]', root)?.addEventListener('click', () =>
+    navigate(casePath('board', caseData.id)),
+  );
 }
 
 function qsaRebind(root, button) {

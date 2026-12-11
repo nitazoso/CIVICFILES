@@ -5,9 +5,9 @@ import { collectEvidence } from '../engine/InvestigationEngine.js';
 import { foundEvidence } from '../engine/EvidenceEngine.js';
 import { closeModal, modalMarkup, openModal } from '../components/Modal.js';
 import { delegate, escapeHtml, qs } from '../utils/helpers.js';
-import caseData from '../data/cases/case-001.json';
+import { casePath } from '../data/cases/index.js';
 
-export function render(state) {
+export function render(state, caseData) {
   const progress = state.progress[caseData.id];
   const unlocked = progress.crossword.codeUnlocked;
   return pageShell({
@@ -43,7 +43,7 @@ export function render(state) {
         <section class="panel">
           <span class="eyebrow">INVENTARIS BUKTI</span>
           <h2>Kumpulkan berkas</h2>
-          <p class="field-help" data-found-count>${foundCount(state)} berkas terkumpul dari ${caseData.evidence.length} berkas.</p>
+          <p class="field-help" data-found-count>${foundCount(state, caseData)} berkas terkumpul dari ${caseData.evidence.length} berkas.</p>
           <ul class="inventory">
             ${caseData.evidence
               .map(
@@ -75,11 +75,11 @@ export function render(state) {
   });
 }
 
-function foundCount(state) {
+function foundCount(state, caseData) {
   return foundEvidence(state.progress[caseData.id]).size;
 }
 
-export function bind(root) {
+export function bind(root, _state, caseData) {
   delegate(root, '[data-read]', 'click', (_event, button) => {
     const item = caseData.evidence.find((evidence) => evidence.id === button.dataset.read);
     const body = qs('[data-modal-body]', root);
@@ -96,7 +96,7 @@ export function bind(root) {
     button.disabled = true;
     const status = qs('[data-found-count]', root);
     if (status) {
-      status.textContent = `${foundCount(loadState())} berkas terkumpul dari ${caseData.evidence.length} berkas.`;
+      status.textContent = `${foundCount(loadState(), caseData)} berkas terkumpul dari ${caseData.evidence.length} berkas.`;
     }
   });
   qs('[data-action="next"]', root)?.addEventListener('click', () => {
@@ -104,7 +104,7 @@ export function bind(root) {
       state.progress[caseData.id].introViewed = true;
       return state;
     });
-    navigate('crossword');
+    navigate(casePath('crossword', caseData.id));
   });
   qs('[data-action="back"]', root)?.addEventListener('click', () => navigate('cases'));
 }

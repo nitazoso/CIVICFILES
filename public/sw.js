@@ -1,4 +1,4 @@
-const CACHE_NAME = 'civic-files-v2';
+const CACHE_NAME = 'civic-files-v4';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(['./', './index.html', './manifest.webmanifest', './favicon.ico', './icons/icon.svg'])));

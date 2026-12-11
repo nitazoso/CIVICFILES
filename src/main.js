@@ -12,7 +12,7 @@ import * as verdict from './pages/FinalVerdict.js';
 import * as result from './pages/Result.js';
 import * as leaderboard from './pages/Leaderboard.js';
 import * as settings from './pages/Settings.js';
-import caseData from './data/cases/case-001.json';
+import { DEFAULT_CASE_ID, casePath, getCase, isPlayableCase } from './data/cases/index.js';
 import { canAnalyzeCase } from './engine/InvestigationEngine.js';
 import { navbarMarkup } from './components/Navbar.js';
 
@@ -38,16 +38,36 @@ const navItems = [
 
 let cleanup = null;
 
-function canEnter(path, state) {
+function caseFromRoute(params) {
+  const id = params.get('case') || DEFAULT_CASE_ID;
+  return isPlayableCase(id) ? getCase(id) : null;
+}
+
+function canEnter(path, state, caseData) {
   if (path === 'home' || path === 'name' || path === 'leaderboard' || path === 'settings') return true;
   if (!state.nickname) return false;
-  const progress = state.progress['case-001'];
-  if (path === 'cases' || path === 'investigation') return true;
+  if (path === 'cases') return true;
+  if (!caseData) return false;
+  const progress = state.progress[caseData.id];
+  if (!progress) return false;
+  if (path === 'investigation') return true;
   if (path === 'crossword') return progress.introViewed;
   if (path === 'board') return canAnalyzeCase(caseData, progress);
   if (path === 'verdict') return progress.evidence.submitted;
   if (path === 'result') return progress.verdict.submitted;
   return false;
+}
+
+function fallbackFor(path, state, caseData) {
+  if (!state.nickname) return 'name';
+  if (!caseData) return 'cases';
+  const progress = state.progress[caseData.id];
+  if (path === 'crossword') return casePath('investigation', caseData.id);
+  if (path === 'board') {
+    return casePath(progress.crossword.codeUnlocked ? 'investigation' : 'crossword', caseData.id);
+  }
+  if (path === 'verdict' || path === 'result') return casePath('board', caseData.id);
+  return 'cases';
 }
 
 function shell(state) {
@@ -60,20 +80,15 @@ function shell(state) {
 }
 
 function renderApp() {
-  const { path } = currentRoute();
+  const { path, params } = currentRoute();
   if (!routes[path]) {
     navigate('home');
     return;
   }
   const state = loadState();
-  if (!canEnter(path, state)) {
-    const fallback =
-      path === 'result' || path === 'verdict'
-        ? 'board'
-        : path === 'board' && state.progress[caseData.id].crossword.codeUnlocked
-          ? 'investigation'
-          : 'cases';
-    navigate(fallback);
+  const caseData = caseFromRoute(params);
+  if (!canEnter(path, state, caseData)) {
+    navigate(fallbackFor(path, state, caseData));
     return;
   }
   if (cleanup) cleanup();
@@ -82,8 +97,8 @@ function renderApp() {
   const app = document.getElementById('app');
   app.innerHTML = shell(state);
   const pageRoot = document.getElementById('page-root');
-  pageRoot.innerHTML = routes[path].render(state);
-  const maybeCleanup = routes[path].bind?.(pageRoot, state);
+  pageRoot.innerHTML = routes[path].render(state, caseData);
+  const maybeCleanup = routes[path].bind?.(pageRoot, state, caseData);
   if (typeof maybeCleanup === 'function') cleanup = maybeCleanup;
   document.body.classList.toggle('reduced-motion', state.settings.reducedMotion);
   setHeaderActive(path);

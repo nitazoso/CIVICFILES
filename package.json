@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Civic Files: The Last Evidence - playable vertical slice of Case 001",
+  "description": "Civic Files: The Last Evidence - four playable PPKn investigation cases",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

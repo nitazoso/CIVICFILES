@@ -38,7 +38,7 @@ Pemain akan:
 
 Setiap jawaban yang benar akan membantu membuka bagian investigasi berikutnya.
 
-# 3. LIMA KASUS UTAMA
+# 3. KASUS UTAMA
 
 ## CASE 001: THE SILENCED VOICE
 **Materi:** Hak Asasi Manusia, kebebasan berpendapat, demokrasi, UUD 1945.
@@ -52,18 +52,18 @@ Tugas pemain:
 - Menentukan apakah tindakan dalam kasus tersebut melanggar prinsip demokrasi.
 
 ## CASE 002: THE MISSING MANDATE
-**Materi:** Demokrasi, pemilu, kedaulatan rakyat, partisipasi masyarakat.
+**Materi:** Demokrasi, kedaulatan rakyat, partisipasi masyarakat, norma, dan kesepakatan.
 
 Sebuah proses pemilihan mengalami kejanggalan. Dokumen keputusan tidak sesuai dengan hasil yang diketahui masyarakat.
 
 Tugas pemain:
 - Memeriksa dokumen pemilihan.
 - Menemukan ketidaksesuaian informasi.
-- Memahami prinsip pemilu yang demokratis.
+- Memahami prinsip demokrasi dan kedaulatan rakyat.
 - Menentukan bentuk penyelesaian yang tepat.
 
 ## CASE 003: THE DIVIDED NATION
-**Materi:** Bhinneka Tunggal Ika, toleransi, persatuan, keberagaman.
+**Materi:** Keberagaman, toleransi, persatuan, norma, dan kehidupan bersama.
 
 Konflik muncul setelah perbedaan latar belakang dan pendapat menyebabkan perpecahan dalam suatu lingkungan masyarakat.
 
@@ -74,27 +74,20 @@ Tugas pemain:
 - Menentukan solusi yang menjaga persatuan.
 
 ## CASE 004: THE BROKEN AUTHORITY
-**Materi:** Lembaga negara, konstitusi, pembagian kekuasaan, checks and balances.
+**Materi:** Konstitusi, norma, kewenangan, dan tanggung jawab.
 
 Sebuah keputusan lembaga negara menimbulkan dugaan penyalahgunaan kewenangan.
 
 Tugas pemain:
-- Menelusuri kewenangan lembaga terkait.
+- Menelusuri dasar kewenangan lembaga terkait.
 - Mengidentifikasi batas kekuasaan.
-- Memahami hubungan antarlembaga negara.
+- Memahami pentingnya konstitusi dan aturan.
 - Menentukan prinsip ketatanegaraan yang dilanggar.
 
 ## CASE 005: THE FINAL VERDICT
 **Materi:** Gabungan seluruh materi PPKn SMA.
 
-Kasus terakhir menggabungkan beberapa persoalan dari kasus sebelumnya. Pemain harus menggunakan seluruh pengetahuan dan kemampuan investigasi untuk menyelesaikannya.
-
-Tugas pemain:
-- Menghubungkan berbagai bukti.
-- Memecahkan teka-teki tingkat lanjut.
-- Menganalisis beberapa kemungkinan.
-- Menentukan kesimpulan akhir.
-- Memberikan dasar PPKn yang sesuai.
+Status: **ditunda**. Case 005 tetap terkunci sampai kontennya disiapkan.
 
 # 4. MEKANIK PERMAINAN
 
@@ -165,7 +158,7 @@ Skor awal yang direncanakan:
 
 Skor dihitung menggunakan JavaScript.
 
-Catatan implementasi: timer dan bonus waktu dihapus; skor maksimal Case 001 adalah 3450.
+Catatan implementasi: timer dan bonus waktu dihapus; skor maksimal Case 001 adalah 3350 (12 entri TTS), sedangkan Case 002–004 adalah 3450 (13 entri TTS).
 
 Pemain dapat melihat:
 - Skor setiap kasus.
@@ -384,13 +377,14 @@ URL mengikuti username dan nama repository GitHub.
 - Membuat analisis bukti.
 - Membuat final verdict.
 
-## Tahap 5: Konten Lima Kasus
-- Membuat seluruh cerita.
+## Tahap 5: Konten Kasus
+- Membuat cerita dan soal Case 001–004.
 - Menulis soal TTS.
 - Menyusun jawaban.
 - Menentukan posisi setiap jawaban dalam grid.
 - Menentukan bukti dan kode rahasia.
 - Menyiapkan pembahasan PPKn.
+- Menunda Case 005 sampai kontennya siap.
 
 ## Tahap 6: Penyimpanan Lokal
 - Menyimpan nickname.
@@ -434,7 +428,7 @@ URL mengikuti username dan nama repository GitHub.
 
 Fitur yang tersedia:
 - Single player.
-- Lima kasus investigasi.
+- Empat kasus investigasi aktif (Case 001–004); Case 005 ditunda.
 - TTS interaktif.
 - Sistem bukti.
 - Kode rahasia.

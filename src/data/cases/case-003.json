@@ -2,7 +2,380 @@
   "id": "case-003",
   "code": "CASE 003",
   "title": "THE DIVIDED NATION",
-  "topic": "Bhinneka Tunggal Ika, toleransi, persatuan, keberagaman",
-  "locked": true,
-  "status": "segera hadir"
+  "titleId": "Bangsa yang Terbelah",
+  "difficulty": "Menengah",
+  "topic": "Persatuan, toleransi, ideologi terbuka, dan keberagaman",
+  "summary": "Sebuah unggahan di grup sekolah memicu perpecahan antar kelompok. Apakah perbedaan pendapat masih bisa diselesaikan dengan musyawarah?",
+  "brief": [
+    "Sebuah unggahan di grup sekolah menyinggung kebiasaan salah satu kelompok. Komentar saling menyerang, dan sebuah pesan berantai menyebut kelompok lain akan menyerang acara sekolah.",
+    "Beberapa siswa mulai memisahkan diri dan menolak bekerja sama. Guru BK mengajak mediasi, tetapi suasana masih tegang.",
+    "Sebagai penyelidik civic, kamu harus memilah fakta, opini, dugaan, dan hoaks, lalu menentukan cara menjaga persatuan."
+  ],
+  "chronology": [
+    {
+      "time": "Senin 08.00",
+      "event": "Unggahan tentang kebiasaan salah satu kelompok dipasang di grup sekolah."
+    },
+    {
+      "time": "Senin 10.00",
+      "event": "Komentar saling menyerang mulai memenuhi grup."
+    },
+    {
+      "time": "Senin 13.00",
+      "event": "Pesan berantai menyebut 'kelompok lain akan menyerang acara sekolah'."
+    },
+    {
+      "time": "Selasa 09.00",
+      "event": "Beberapa siswa menolak bekerja sama dalam kelompok lintas kelas."
+    },
+    {
+      "time": "Selasa 11.00",
+      "event": "Guru BK menggelar mediasi."
+    },
+    {
+      "time": "Rabu 08.00",
+      "event": "Seorang siswa meminta maaf dan mengajak klarifikasi."
+    }
+  ],
+  "crossword": {
+    "rows": 17,
+    "cols": 17,
+    "secretCode": "SATU",
+    "secretCodeInstruction": "Empat kotak bertanda khusus berisi huruf kode. Susun hurufnya berdasarkan nomor kecil di sudut kotak untuk membuka dokumen yang disita.",
+    "entries": [
+      {
+        "number": 1,
+        "answer": "TERBUKA",
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "clue": "Sifat ideologi yang nilai dasarnya tetap tetapi dapat menyesuaikan zaman.",
+        "hint": "Lawan dari tertutup."
+      },
+      {
+        "number": 2,
+        "answer": "RADIKALISME",
+        "direction": "down",
+        "row": 1,
+        "col": 8,
+        "clue": "Paham yang menghendaki perubahan secara ekstrem.",
+        "hint": "Perlu diwaspadai."
+      },
+      {
+        "number": 3,
+        "answer": "MUSYAWARAH",
+        "direction": "across",
+        "row": 2,
+        "col": 4,
+        "clue": "Cara menyelesaikan perbedaan melalui perundingan.",
+        "hint": "Mengutamakan kesepakatan."
+      },
+      {
+        "number": 4,
+        "answer": "ROYONG",
+        "direction": "down",
+        "row": 2,
+        "col": 11,
+        "clue": "Bagian dari gotong royong; kerja bersama untuk kepentingan bersama.",
+        "hint": "Berkaitan dengan gotong."
+      },
+      {
+        "number": 5,
+        "answer": "IDEOLOGI",
+        "direction": "down",
+        "row": 4,
+        "col": 13,
+        "clue": "Kumpulan nilai dan cita-cita yang menjadi pedoman.",
+        "hint": "Pancasila adalah salah satunya."
+      },
+      {
+        "number": 6,
+        "answer": "PANCASILA",
+        "direction": "across",
+        "row": 7,
+        "col": 1,
+        "clue": "Dasar negara dan ideologi bangsa Indonesia.",
+        "hint": "Memiliki lima sila."
+      },
+      {
+        "number": 7,
+        "answer": "PERSATUAN",
+        "direction": "down",
+        "row": 7,
+        "col": 1,
+        "clue": "Sila ketiga Pancasila; menjaga keutuhan bangsa.",
+        "hint": "Simbolnya pohon beringin."
+      },
+      {
+        "number": 8,
+        "answer": "GOTONG",
+        "direction": "across",
+        "row": 9,
+        "col": 10,
+        "clue": "Bagian dari gotong royong; sikap saling membantu.",
+        "hint": "Berkaitan dengan royong."
+      },
+      {
+        "number": 9,
+        "answer": "ADIL",
+        "direction": "across",
+        "row": 11,
+        "col": 1,
+        "clue": "Sesuai dengan hak dan kewajiban yang seimbang.",
+        "hint": "Salah satu nilai Pancasila."
+      },
+      {
+        "number": 10,
+        "answer": "BERINGIN",
+        "direction": "across",
+        "row": 11,
+        "col": 7,
+        "clue": "Simbol sila ketiga Pancasila.",
+        "hint": "Pohon yang rindang."
+      },
+      {
+        "number": 11,
+        "answer": "NORMA",
+        "direction": "down",
+        "row": 11,
+        "col": 11,
+        "clue": "Aturan atau pedoman perilaku.",
+        "hint": "Membantu menjaga ketertiban."
+      },
+      {
+        "number": 12,
+        "answer": "TOLERANSI",
+        "direction": "across",
+        "row": 13,
+        "col": 7,
+        "clue": "Sikap menghargai perbedaan.",
+        "hint": "Cara menghadapi keberagaman."
+      },
+      {
+        "number": 13,
+        "answer": "HOAKS",
+        "direction": "across",
+        "row": 15,
+        "col": 9,
+        "clue": "Informasi palsu yang disebarkan seolah-olah benar.",
+        "hint": "Harus diverifikasi."
+      }
+    ],
+    "specialCells": [
+      {
+        "order": 1,
+        "row": 10,
+        "col": 1
+      },
+      {
+        "order": 2,
+        "row": 7,
+        "col": 2
+      },
+      {
+        "order": 3,
+        "row": 9,
+        "col": 12
+      },
+      {
+        "order": 4,
+        "row": 2,
+        "col": 5
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "EV-01",
+      "label": "Bukti A-01",
+      "type": "Dokumen",
+      "title": "Tangkapan layar unggahan awal",
+      "body": "Unggahan berisi pendapat tentang kebiasaan salah satu kelompok. Unggahan dapat dibaca dan diverifikasi isinya.",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Keberadaan dan isi unggahan dapat diperiksa langsung."
+    },
+    {
+      "id": "EV-02",
+      "label": "Bukti A-02",
+      "type": "Pesan",
+      "title": "Komentar saling menyerang",
+      "body": "Beberapa komentar berisi ejekan dan tuduhan antar kelompok. Komentar benar-benar diposting di grup.",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Fakta bahwa komentar diposting dapat dicek; penilaian bahwa kelompok lain buruk adalah opini."
+    },
+    {
+      "id": "EV-03",
+      "label": "Bukti B-01",
+      "type": "Pesan",
+      "title": "Pesan berantai tentang serangan",
+      "body": "\"Kelompok lain akan menyerang acara sekolah besok!\" Pesan diteruskan tanpa bukti atau sumber.",
+      "classification": "speculation",
+      "isRedHerring": false,
+      "note": "Pesan tanpa bukti adalah contoh hoaks dan post-truth yang dapat memperparah perpecahan."
+    },
+    {
+      "id": "EV-04",
+      "label": "Bukti B-02",
+      "type": "Pesan",
+      "title": "Opini siswa tentang kelompok lain",
+      "body": "\"Menurutku kelompok itu memang tidak mau damai.\"",
+      "classification": "opinion",
+      "isRedHerring": false,
+      "note": "Kalimat ini adalah penilaian pribadi, bukan fakta yang terbukti."
+    },
+    {
+      "id": "EV-05",
+      "label": "Bukti C-01",
+      "type": "Pernyataan",
+      "title": "Kesaksian guru BK",
+      "body": "\"Saya melihat sendiri mediasi berjalan. Kedua pihak diminta menjelaskan tanpa saling menyerang.\"",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Kesaksian dapat dicocokkan dengan catatan mediasi."
+    },
+    {
+      "id": "EV-06",
+      "label": "Bukti C-02",
+      "type": "Dokumen",
+      "title": "Catatan mediasi",
+      "body": "Catatan berisi kesepakatan untuk berhenti saling menyerang, menghapus unggahan provokatif, dan menggelar klarifikasi.",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Catatan mediasi menunjukkan adanya upaya musyawarah dan kesepakatan."
+    },
+    {
+      "id": "EV-07",
+      "label": "Bukti D-01",
+      "type": "Pesan",
+      "title": "Ajakan damai di grup",
+      "body": "\"Sebaiknya kita berhenti saling menyerang dan bicara baik-baik.\"",
+      "classification": "opinion",
+      "isRedHerring": false,
+      "note": "Ajakan ini berisi penilaian dan harapan pribadi, bukan data objektif."
+    },
+    {
+      "id": "EV-08",
+      "label": "Bukti A-03",
+      "type": "Dokumen",
+      "title": "Video klarifikasi",
+      "body": "Video berisi permintaan maaf dan penjelasan bahwa unggahan awal tidak bermaksud menghina.",
+      "classification": "fact",
+      "isRedHerring": false,
+      "note": "Video dapat ditonton dan isinya diverifikasi."
+    },
+    {
+      "id": "EV-09",
+      "label": "Bukti X-01",
+      "type": "Dokumen",
+      "title": "Daftar belanja acara",
+      "body": "Daftar belanja konsumsi untuk acara sekolah, termasuk air mineral dan snack.",
+      "classification": "irrelevant",
+      "isRedHerring": true,
+      "note": "Daftar belanja tidak menjelaskan sumber perpecahan."
+    },
+    {
+      "id": "EV-10",
+      "label": "Bukti X-02",
+      "type": "Dokumen",
+      "title": "Jadwal ekstrakurikuler",
+      "body": "Jadwal latihan basket dan paduan suara minggu ini.",
+      "classification": "irrelevant",
+      "isRedHerring": true,
+      "note": "Jadwal ekstrakurikuler tidak berkaitan dengan konflik antar kelompok."
+    },
+    {
+      "id": "EV-11",
+      "label": "Bukti D-02",
+      "type": "Pernyataan",
+      "title": "Dugaan adanya provokator",
+      "body": "\"Pasti ada provokator dari luar yang sengaja memecah kita.\"",
+      "classification": "speculation",
+      "isRedHerring": false,
+      "note": "Kata 'pasti' tanpa bukti menunjukkan dugaan, bukan fakta."
+    },
+    {
+      "id": "EV-12",
+      "label": "Bukti A-04",
+      "type": "Dokumen",
+      "title": "Nota kesepakatan (terkunci)",
+      "body": "Nota kesepakatan damai: kedua pihak sepakat mengutamakan persatuan. Di bawahnya ada coretan: kode pembuka berarti 'satu'.",
+      "classification": "fact",
+      "isRedHerring": false,
+      "lockedByCode": true,
+      "note": "Dokumen ini terbuka setelah kode rahasia dari kotak khusus TTS dimasukkan."
+    }
+  ],
+  "verdict": {
+    "instruction": "Pilih satu jawaban paling tepat untuk setiap pertanyaan. Kamu baru bisa melihat pembahasan setelah semua jawaban dikirim.",
+    "questions": [
+      {
+        "id": "VQ-1",
+        "question": "Apa yang sebenarnya terjadi?",
+        "options": [
+          "Perbedaan pendapat berubah menjadi perpecahan setelah beredar komentar menyerang dan pesan berantai tanpa bukti.",
+          "Semua siswa sepakat mengakhiri kegiatan sekolah.",
+          "Kelompok lain benar-benar menyerang acara sekolah.",
+          "Tidak ada konflik; grup hanya membahas jadwal ekstrakurikuler."
+        ],
+        "correct": 0,
+        "explanation": "Konflik dipicu perbedaan pendapat, diperparah komentar menyerang dan hoaks, bukan oleh serangan yang terbukti."
+      },
+      {
+        "id": "VQ-2",
+        "question": "Prinsip Pancasila dan sikap apa yang berkaitan?",
+        "options": [
+          "Kekuasaan mutlak satu kelompok.",
+          "Menghindari semua perbedaan pendapat.",
+          "Sila ketiga Persatuan Indonesia, ideologi terbuka, toleransi, dan musyawarah.",
+          "Menyebarkan informasi agar kelompok lain takut."
+        ],
+        "correct": 2,
+        "explanation": "Persatuan, ideologi terbuka, toleransi, dan musyawarah adalah kunci menyikapi perbedaan tanpa perpecahan."
+      },
+      {
+        "id": "VQ-3",
+        "question": "Apa yang harus dilakukan terhadap pesan berantai tanpa bukti?",
+        "options": [
+          "Langsung menyebarkan agar semua waspada.",
+          "Memeriksa kebenaran informasi dan tidak menyebarkannya sebelum terbukti.",
+          "Menambahkan komentar agar lebih seru.",
+          "Menganggapnya sebagai fakta karena banyak yang meneruskan."
+        ],
+        "correct": 1,
+        "explanation": "Hoaks dan post-truth diatasi dengan berpikir kritis dan memeriksa kebenaran informasi."
+      },
+      {
+        "id": "VQ-4",
+        "question": "Bagaimana penyelesaian yang tepat?",
+        "options": [
+          "Memisahkan kelompok yang berbeda agar tidak bertemu.",
+          "Membiarkan konflik karena akan selesai sendiri.",
+          "Menghukum semua siswa tanpa mendengar penjelasan.",
+          "Menggelar musyawarah, mendengarkan semua pihak, dan mencari kesepakatan yang menghargai perbedaan."
+        ],
+        "correct": 3,
+        "explanation": "Musyawarah dan sikap menghargai perbedaan menjaga persatuan serta mencegah perpecahan."
+      }
+    ],
+    "material": {
+      "title": "Catatan materi: persatuan, toleransi, dan ideologi terbuka",
+      "paragraphs": [
+        "Sila ketiga Pancasila, Persatuan Indonesia, mengingatkan bahwa perbedaan latar belakang tidak boleh menghancurkan keutuhan bersama. Simbol sila ketiga adalah pohon beringin, yang menggambarkan tempat berlindung bagi banyak orang.",
+        "Kelima sila Pancasila merupakan satu kesatuan. Persatuan perlu dilandasi kemanusiaan yang adil dan beradab (Sila kedua), diselesaikan dengan musyawarah (Sila keempat), dan diarahkan pada keadilan sosial (Sila kelima).",
+        "Pancasila sebagai ideologi terbuka memiliki nilai dasar yang tetap, tetapi penerapannya dapat menyesuaikan perkembangan zaman. Ideologi terbuka menerima perbedaan dan perubahan sesuai nilai dasarnya, sedangkan ideologi tertutup bersifat kaku dan cenderung memaksakan pemikiran tertentu.",
+        "Tantangan penerapan Pancasila di era modern antara lain radikalisme, yaitu paham yang menghendaki perubahan secara ekstrem; hoaks, yaitu informasi palsu yang disebarkan seolah-olah benar; dan post-truth, yaitu keadaan ketika emosi dan keyakinan pribadi lebih memengaruhi opini daripada fakta objektif.",
+        "Cara menghadapi tantangan tersebut adalah berpikir kritis, memeriksa kebenaran informasi, menjaga toleransi, dan menerapkan gotong royong. Toleransi berarti menghargai perbedaan tanpa harus menyamakan semua pendapat.",
+        "Norma dan kesepakatan membantu menyelesaikan perbedaan. Musyawarah menjadi jalan untuk mencari kesepakatan yang menghargai hak semua pihak dan menjaga persatuan."
+      ],
+      "points": [
+        "Fakta: unggahan, komentar, catatan mediasi, dan video klarifikasi dapat diperiksa.",
+        "Opini: penilaian bahwa kelompok lain tidak mau damai adalah pendapat pribadi.",
+        "Dugaan/hoaks: pesan tentang serangan dan provokator luar tidak didukung bukti.",
+        "Tidak relevan: daftar belanja dan jadwal ekstrakurikuler tidak menjelaskan konflik.",
+        "Penyelesaian: musyawarah, toleransi, gotong royong, dan berpikir kritis."
+      ]
+    }
+  }
 }

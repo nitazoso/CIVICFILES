@@ -4,9 +4,9 @@ import { navigate } from '../router.js';
 import { loadState, updateState } from '../engine/GameState.js';
 import { allEvidenceFound } from '../engine/EvidenceEngine.js';
 import { qs } from '../utils/helpers.js';
-import caseData from '../data/cases/case-001.json';
+import { casePath } from '../data/cases/index.js';
 
-export function render(state) {
+export function render(state, caseData) {
   const progress = state.progress[caseData.id];
   const unlocked = progress.crossword.codeUnlocked;
   const allFound = allEvidenceFound(caseData, progress);
@@ -31,13 +31,15 @@ function statusText(unlocked, allFound) {
   return allFound ? 'Semua berkas sudah terkumpul.' : 'Dokumen tersita sudah dibuka. Kumpulkan berkasnya di ruang penyelidikan.';
 }
 
-export function bind(root, state) {
+export function bind(root, state, caseData) {
   const next = qs('[data-action="next"]', root);
-  qs('[data-action="back"]', root)?.addEventListener('click', () => navigate('investigation'));
+  qs('[data-action="back"]', root)?.addEventListener('click', () =>
+    navigate(casePath('investigation', caseData.id)),
+  );
   next?.addEventListener('click', () => {
     const progress = loadState().progress[caseData.id];
     const allFound = allEvidenceFound(caseData, progress);
-    navigate(allFound ? 'board' : 'investigation');
+    navigate(casePath(allFound ? 'board' : 'investigation', caseData.id));
   });
 
   return createCrossword(qs('[data-crossword-root]', root), caseData, state, (patch) => {
@@ -46,12 +48,14 @@ export function bind(root, state) {
       return current;
     });
     const status = qs('[data-code-status]', root);
-    if (patch.codeUnlocked !== undefined) {
+    if (patch.codeUnlocked !== undefined && status) {
       const progress = loadState().progress[caseData.id];
       const allFound = allEvidenceFound(caseData, progress);
       status.textContent = statusText(patch.codeUnlocked, allFound);
-      next.disabled = !patch.codeUnlocked;
-      next.textContent = allFound ? 'Lanjut ke papan bukti' : 'Kumpulkan berkas';
+      if (next) {
+        next.disabled = !patch.codeUnlocked;
+        next.textContent = allFound ? 'Lanjut ke papan bukti' : 'Kumpulkan berkas';
+      }
     }
   });
 }

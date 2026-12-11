@@ -5,11 +5,11 @@ import { loadState, resetCase, updateState } from '../engine/GameState.js';
 import { escapeHtml, qs } from '../utils/helpers.js';
 import { scoreTableMarkup } from '../components/ScorePanel.js';
 import { formatDate } from '../utils/date.js';
-import caseData from '../data/cases/case-001.json';
+import { casePath } from '../data/cases/index.js';
 
-export function render(state) {
+export function render(state, caseData) {
   const progress = state.progress[caseData.id];
-  const score = progress.score ?? finalize(state);
+  const score = progress.score ?? finalize(state, caseData);
   return pageShell({
     kicker: `${caseData.code} // LAPORAN HASIL`,
     title: 'Hasil penyelidikan',
@@ -42,7 +42,7 @@ function stampLabel(total, max) {
   return ratio >= 0.65 ? 'BERKAS SELESAI' : 'DITINJAU ULANG';
 }
 
-function finalize(state) {
+function finalize(state, caseData) {
   const progress = state.progress[caseData.id];
   const score = computeScore(caseData, progress);
   const entry = {
@@ -67,12 +67,12 @@ function finalize(state) {
   return score;
 }
 
-export function bind() {
-  qs('[data-action="leaderboard"]')?.addEventListener('click', () => navigate('leaderboard'));
-  qs('[data-action="home"]')?.addEventListener('click', () => navigate('home'));
-  qs('[data-action="replay"]')?.addEventListener('click', () => {
+export function bind(root, _state, caseData) {
+  qs('[data-action="leaderboard"]', root)?.addEventListener('click', () => navigate('leaderboard'));
+  qs('[data-action="home"]', root)?.addEventListener('click', () => navigate('home'));
+  qs('[data-action="replay"]', root)?.addEventListener('click', () => {
     resetCase(caseData.id);
-    navigate('investigation');
+    navigate(casePath('investigation', caseData.id));
   });
 }
 

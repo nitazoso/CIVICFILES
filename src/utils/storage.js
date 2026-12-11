@@ -1,4 +1,4 @@
-export const STORAGE_KEY = 'civic-files-v3';
+export const STORAGE_KEY = 'civic-files-v4';
 
 export function readRaw() {
   try {

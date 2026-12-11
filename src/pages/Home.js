@@ -1,10 +1,11 @@
 import { pageShell } from '../components/ui.js';
 import { navigate } from '../router.js';
 import { escapeHtml } from '../utils/helpers.js';
+import { CASES } from '../data/cases/index.js';
 
 export function render(state) {
   const nickname = state.nickname ? `, ${escapeHtml(state.nickname)}` : '';
-  const canContinue = state.progress['case-001'].introViewed;
+  const canContinue = CASES.some((item) => state.progress[item.id]?.introViewed);
   return pageShell({
     kicker: 'ARSIP KASUS CIVIC // PPKn SMA',
     title: 'CIVIC FILES: THE LAST EVIDENCE',
@@ -14,7 +15,7 @@ export function render(state) {
       <section class="hero panel">
         <div>
           <span class="eyebrow">SELAMAT DATANG${nickname ? ` ${nickname}` : ''}</span>
-          <h2>Satu suara dibungkam. Satu berkas menunggu.</h2>
+          <h2>Empat berkas menunggu. Satu kebenaran harus ditemukan.</h2>
           <p>Setiap kasus menguji kemampuanmu membedakan fakta, opini, dugaan, dan informasi yang tidak relevan—lalu mengaitkannya dengan hak dan kewajiban warga negara.</p>
           <div class="hero-actions">
             <button class="btn btn-primary" data-action="start" type="button">${canContinue ? 'Lanjutkan penyelidikan' : 'Mulai penyelidikan'}</button>
@@ -23,7 +24,7 @@ export function render(state) {
           </div>
         </div>
         <div class="file-stack" aria-hidden="true">
-          <div class="file-sheet"><span>CASE 001</span><strong>THE SILENCED VOICE</strong><i></i><i></i><i></i></div>
+          <div class="file-sheet"><span>CASE 001–004</span><strong>ARSIP CIVIC</strong><i></i><i></i><i></i></div>
           <div class="file-sheet file-sheet-2"><span>LAMPIRAN</span><strong>KODE: ••••</strong></div>
         </div>
       </section>

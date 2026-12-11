@@ -4,9 +4,9 @@ import { navigate } from '../router.js';
 import { loadState, updateState } from '../engine/GameState.js';
 import { CLASSIFICATIONS, allEvidenceFound } from '../engine/EvidenceEngine.js';
 import { delegate, escapeHtml, qs } from '../utils/helpers.js';
-import caseData from '../data/cases/case-001.json';
+import { casePath } from '../data/cases/index.js';
 
-export function render(state) {
+export function render(state, caseData) {
   const progress = state.progress[caseData.id];
   return pageShell({
     kicker: `${caseData.code} // TAHAP 4 // EVIDENCE ANALYSIS`,
@@ -29,9 +29,9 @@ export function render(state) {
           ).join('')}
         </div>
       </section>
-      <div class="evidence-grid" data-evidence-grid>${cards(state)}</div>
+      <div class="evidence-grid" data-evidence-grid>${cards(state, caseData)}</div>
       <div class="submit-bar">
-        <span data-board-status>${statusText(progress)}</span>
+        <span data-board-status>${statusText(progress, caseData)}</span>
         <div class="page-actions">
           <button class="btn btn-ghost" data-action="back" type="button">Kembali ke TTS</button>
           <button class="btn btn-primary" data-action="submit" type="button">Kirim klasifikasi</button>
@@ -41,7 +41,7 @@ export function render(state) {
   });
 }
 
-function statusText(progress) {
+function statusText(progress, caseData) {
   if (progress.evidence.submitted) {
     return `Analisis selesai: ${progress.evidence.correctCount}/${caseData.evidence.length} tepat.`;
   }
@@ -50,7 +50,7 @@ function statusText(progress) {
   return `${filled}/${caseData.evidence.length} berkas dianalisis · ${found}/${caseData.evidence.length} berkas terkumpul.`;
 }
 
-function cards(state) {
+function cards(state, caseData) {
   const progress = state.progress[caseData.id];
   return caseData.evidence
     .map((item) => {
@@ -65,7 +65,7 @@ function cards(state) {
     .join('');
 }
 
-export function bind(root) {
+export function bind(root, _state, caseData) {
   const grid = qs('[data-evidence-grid]', root);
   const status = qs('[data-board-status]', root);
   const next = qs('[data-action="next"]', root);
@@ -77,9 +77,9 @@ export function bind(root) {
       progress.evidence.classification[button.dataset.classify] = button.dataset.value;
       return state;
     });
-    const state = { progress: { [caseData.id]: readProgress() } };
-    grid.innerHTML = cards(state);
-    status.textContent = statusText(state.progress[caseData.id]);
+    const state = { progress: { [caseData.id]: readProgress(caseData) } };
+    grid.innerHTML = cards(state, caseData);
+    status.textContent = statusText(state.progress[caseData.id], caseData);
   });
 
   qs('[data-action="submit"]', root)?.addEventListener('click', () => {
@@ -95,18 +95,20 @@ export function bind(root) {
       progress.evidence.submitted = complete;
       return state;
     });
-    const progress = readProgress();
-    grid.innerHTML = cards({ progress: { [caseData.id]: progress } });
+    const progress = readProgress(caseData);
+    grid.innerHTML = cards({ progress: { [caseData.id]: progress } }, caseData);
     status.textContent = progress.evidence.submitted
-      ? statusText(progress)
+      ? statusText(progress, caseData)
       : 'Kumpulkan semua berkas dan lengkapi klasifikasi sebelum mengirim.';
     next.disabled = !progress.evidence.submitted;
   });
 
-  qs('[data-action="back"]', root)?.addEventListener('click', () => navigate('crossword'));
-  next?.addEventListener('click', () => navigate('verdict'));
+  qs('[data-action="back"]', root)?.addEventListener('click', () =>
+    navigate(casePath('crossword', caseData.id)),
+  );
+  next?.addEventListener('click', () => navigate(casePath('verdict', caseData.id)));
 }
 
-function readProgress() {
+function readProgress(caseData) {
   return loadState().progress[caseData.id];
 }

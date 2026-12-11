@@ -1,48 +1,63 @@
 import { pageShell, stamp } from '../components/ui.js';
 import { navigate } from '../router.js';
 import { escapeHtml } from '../utils/helpers.js';
-import caseData from '../data/cases/case-001.json';
+import { CASES, LOCKED_CASES, casePath } from '../data/cases/index.js';
 
-const LOCKED = [
-  { code: 'CASE 002', title: 'THE MISSING MANDATE', topic: 'Demokrasi, pemilu, kedaulatan rakyat, partisipasi masyarakat' },
-  { code: 'CASE 003', title: 'THE DIVIDED NATION', topic: 'Bhinneka Tunggal Ika, toleransi, persatuan, keberagaman' },
-  { code: 'CASE 004', title: 'THE BROKEN AUTHORITY', topic: 'Lembaga negara, konstitusi, pembagian kekuasaan, checks and balances' },
-  { code: 'CASE 005', title: 'THE FINAL VERDICT', topic: 'Gabungan seluruh materi PPKn SMA' },
-];
-
-export function render() {
+export function render(state) {
   return pageShell({
     kicker: 'DAFTAR BERKAS',
     title: 'Pilih kasus',
-    subtitle: 'Irisan vertikal v1.0 hanya menyediakan Case 001.',
-    active: '1 / 5 TERSEDIA',
+    subtitle: 'Empat berkas aktif tersedia. Case 005 sedang disiapkan.',
+    active: `${CASES.length} / ${CASES.length + LOCKED_CASES.length} TERSEDIA`,
     body: `
       <section class="case-grid">
-        <article class="case-card is-open">
-          <div class="case-card-head">${stamp('DAPAT DIBUKA', 'is-ok')}</div>
-          <span class="eyebrow">${escapeHtml(caseData.code)}</span>
-          <h2>${escapeHtml(caseData.title)}</h2>
-          <p class="case-title-id">${escapeHtml(caseData.titleId)}</p>
-          <p>${escapeHtml(caseData.summary)}</p>
-          <div class="case-meta"><span>${escapeHtml(caseData.difficulty)}</span><span>${escapeHtml(caseData.topic)}</span></div>
-          <button class="btn btn-primary" data-action="open" type="button">Buka berkas</button>
-        </article>
-        ${LOCKED.map(
-          (item) => `
-          <article class="case-card is-locked">
-            <div class="case-card-head">${stamp('SEGERA HADIR')}</div>
-            <span class="eyebrow">${escapeHtml(item.code)}</span>
-            <h2>${escapeHtml(item.title)}</h2>
-            <p>${escapeHtml(item.topic)}</p>
-            <button class="btn btn-ghost" type="button" disabled>Terkunci</button>
-          </article>`,
-        ).join('')}
+        ${CASES.map((item) => caseCard(item, state)).join('')}
+        ${LOCKED_CASES.map(lockedCard).join('')}
       </section>
       <div class="page-actions"><button class="btn btn-ghost" data-action="back" type="button">Kembali ke beranda</button></div>`,
   });
 }
 
+function caseCard(item, state) {
+  const progress = state.progress[item.id];
+  const done = Boolean(progress?.score);
+  const started = Boolean(progress?.introViewed);
+  const status = done
+    ? stamp('SELESAI', 'is-ok')
+    : started
+      ? stamp('SEDANG DISELIDIKI')
+      : stamp('DAPAT DIBUKA', 'is-ok');
+  const action = done ? `data-case-result="${item.id}"` : `data-case-open="${item.id}"`;
+  const label = done ? 'Lihat hasil' : started ? 'Lanjutkan berkas' : 'Buka berkas';
+  return `
+    <article class="case-card is-open">
+      <div class="case-card-head">${status}</div>
+      <span class="eyebrow">${escapeHtml(item.code)}</span>
+      <h2>${escapeHtml(item.title)}</h2>
+      <p class="case-title-id">${escapeHtml(item.titleId)}</p>
+      <p>${escapeHtml(item.summary)}</p>
+      <div class="case-meta"><span>${escapeHtml(item.difficulty)}</span><span>${escapeHtml(item.topic)}</span></div>
+      <button class="btn btn-primary" ${action} type="button">${label}</button>
+    </article>`;
+}
+
+function lockedCard(item) {
+  return `
+    <article class="case-card is-locked">
+      <div class="case-card-head">${stamp('SEGERA HADIR')}</div>
+      <span class="eyebrow">${escapeHtml(item.code)}</span>
+      <h2>${escapeHtml(item.title)}</h2>
+      <p>${escapeHtml(item.topic)}</p>
+      <button class="btn btn-ghost" type="button" disabled>Terkunci</button>
+    </article>`;
+}
+
 export function bind(root) {
-  root.querySelector('[data-action="open"]')?.addEventListener('click', () => navigate('investigation'));
+  root.querySelectorAll('[data-case-open]').forEach((button) => {
+    button.addEventListener('click', () => navigate(casePath('investigation', button.dataset.caseOpen)));
+  });
+  root.querySelectorAll('[data-case-result]').forEach((button) => {
+    button.addEventListener('click', () => navigate(casePath('result', button.dataset.caseResult)));
+  });
   root.querySelector('[data-action="back"]')?.addEventListener('click', () => navigate('home'));
 }
